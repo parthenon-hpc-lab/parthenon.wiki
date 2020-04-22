@@ -23,7 +23,16 @@ Phil will document the correct way to solve this problem.
 Andrew will talk to Karen Tsai offline.
 
 ## Container Iterator + GPU
-Will be discussed offline - somebody fill this in.
+
+- Forrest invested time testing performance of view of views and believes it's serviceable for now, but the door should be left open to future optimizations
+- Josh developed an attempt to make a view of views from a container. Looks in-line with desired properties:
+  - Ability to flatten higher-d variables into view of 3d views (already done)
+  - Desire to control index ordering of variables returned (Josh to implement now)
+  - Desire to return a contiguous block of memory if possible (Jonah to implement later)
+  - Desire to stash/cache view of views when possible to reduce allocations (Jonah to implement later)
+- Josh to open up WIP MR so iterator can be workshopped
+- Jonah to produce some preliminary performance numbers and a bug fix
+- Forrest to performance test it using his framework
 
 # Updates
 ## LANL CS
