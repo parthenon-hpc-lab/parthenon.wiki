@@ -31,3 +31,20 @@ Requires:
 3. as above but with multiple MeshBlocks per GPU/process (i.e., make task management and overlapping Cuda streams work)
 4. as above but with AMR
 5. add MHD (effectively redo 1.-4. but with Faces and Edges)
+
+## LANL Milestones
+
+Target: ICF problem with hydro, gray-rad diffusion, simple burn, on a 3D cartesian mesh with AMR.
+
+Requires:
+- AMR on Cartesian coordinates
+  - Cuda streams (Parthenon)
+  - Parallel execution of tasks (Parthenon)
+- Multi-Material Hydro
+  - Sparse data (Parthenon)
+- Global Solve
+  - Some form of bulk-synchronous tasks (Parthenon)
+
+Target: Integration with legacy code
+- Bulk Synchronous Task Integration
+  - Some form of bulk-synchronous tasks (Parthenon)
