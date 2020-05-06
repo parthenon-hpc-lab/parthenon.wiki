@@ -3,6 +3,7 @@
 - Individual/group updates
 - Milestones
 - Coordinate system abstraction [#150](https://github.com/lanl/parthenon/pull/150)
+- Quick run-through of outstanding non-WIP pull request reviews
 
 ## Athena milestone(s)
 
