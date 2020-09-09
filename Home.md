@@ -1,1 +1,28 @@
 Welcome to the parthenon wiki!
+
+
+Meeting Notes 
+
+[04.22.2020](https://github.com/lanl/parthenon/wiki/2020.04.22-Meeting-Notes)
+
+[05.06.2020](https://github.com/lanl/parthenon/wiki/2020.05.06-Meeting-Notes)
+
+[05.20.2020](https://github.com/lanl/parthenon/wiki/2020.05.20-Meeting-Notes)
+
+[06.03.2020](https://github.com/lanl/parthenon/wiki/2020.06.03-Meeting-Notes)
+
+[06.17.2020](https://github.com/lanl/parthenon/wiki/2020.06.17-Meeting-Notes)
+
+[07.01.2020](https://github.com/lanl/parthenon/wiki/2020.07.01-Meeting-Notes)
+
+[07.06.2020](https://github.com/lanl/parthenon/wiki/2020.07.06-Meeting-Notes:-Performance-Call)
+
+[07.15.2020](https://github.com/lanl/parthenon/wiki/2020.07.15-Meeting-Notes)
+
+[07.29.2020](https://github.com/lanl/parthenon/wiki/2020.07.29-Meeting-Notes)
+
+[08.12.2020](https://github.com/lanl/parthenon/wiki/2020.08.12-Meeting-Notes)
+
+[08.26.2020](https://github.com/lanl/parthenon/wiki/2020.08.26-Meeting-Notes)
+
+[09.09.2020](https://github.com/lanl/parthenon/wiki/2020.09.09-Meeting-Notes)
