@@ -1,1 +1,1 @@
-* F. Glines, P. Grette, and B. O'Shea. Performance Portability in Practice: Challenges and Successes with K-Athena (MHD) & Parthenon (AMR). _Annual Meeting of the German Astronomical Society._ Sept. 2020. [Abstract](http://ag2020.astronomische-gesellschaft.de/view_abstract.php?id=232).
+* F. Glines, P. Grete, and B. O'Shea. Performance Portability in Practice: Challenges and Successes with K-Athena (MHD) & Parthenon (AMR). _Annual Meeting of the German Astronomical Society._ Sept. 2020. [Abstract](http://ag2020.astronomische-gesellschaft.de/view_abstract.php?id=232).
