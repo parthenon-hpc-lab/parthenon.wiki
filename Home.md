@@ -17,3 +17,7 @@
 * [05.20.2020](https://github.com/lanl/parthenon/wiki/2020.05.20-Meeting-Notes)
 * [05.06.2020](https://github.com/lanl/parthenon/wiki/2020.05.06-Meeting-Notes)
 * [04.22.2020](https://github.com/lanl/parthenon/wiki/2020.04.22-Meeting-Notes)
+
+## Misc.
+
+* [Profiling instructions](https://github.com/lanl/parthenon/wiki/Profiling)
