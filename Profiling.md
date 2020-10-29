@@ -77,4 +77,63 @@ Now there should be a `my_profile.qdrep` file (that should be copied to system w
 *Note* that it seems that there's currently a bug that prevents the backtraces for hostcode to be shown properly.
 This has been reported and is currently investigated by the Nsights team. Ask @pgrete for more details.
 
+## Profiling with tau 
 
+This example is on RZAnsel.
+
+N.b.: this is a work in progress
+
+### Prerequisites
+
+It appears that you have to build your own version of tau with spack, so that tau and parthenon are built with the same compilers (compiler families?). This example uses gcc-7.3.1 and spectrum-mpi-2020-08-19:
+*  Add gcc-7.3.1 to your `~/.spack/linux/compilers.yaml`:
+   ```
+   - compiler:
+     spec: gcc@7.3.1
+     paths:
+       cc: /usr/tce/packages/gcc/gcc-7.3.1/bin/gcc
+       cxx: /usr/tce/packages/gcc/gcc-7.3.1/bin/g++
+       f77: /usr/tce/packages/gcc/gcc-7.3.1/bin/gfortran
+       fc: /usr/tce/packages/gcc/gcc-7.3.1/bin/gfortran
+     flags: {}
+     operating_system: rhel7
+     target: ppc64le
+     modules: [gcc/7.3.1]
+     environment: {}
+     extra_rpaths: []
+   ```
+
+*  Set your `~/.spack/packages.yaml` to know about spectrum-mpi, and to prefer gcc over clang:
+   ```
+   packages:
+     all:
+        compiler: [gcc, clang]
+   # to prefer gcc to clang and only use spectrum mpi.
+        providers:
+            mpi: [spectrum-mpi]
+     spectrum-mpi:
+       version: [2020.08.19]
+       modules:
+        spectrum-mpi@2020.08.19: spectrum-mpi/2020.08.19
+       buildable: False
+   ```
+
+*  Verify concretized spec: `spack spec tau+mpi`
+
+*  and install: `spack install tau+mpi`
+
+
+### Dynamic instrumentation
+
+1.  Build Parthenon. I don't know if you have to do anything special.
+
+2.  Load tau: `spack load -r tau+mpi`
+
+3.  Use `tau_exec` to collect profile data, e.g. like this:
+    ```
+    jsrun -p 2 -g 1 -c 2 -M "-gpu" tau_exec ../../bld/example/advection/advection-example -i ../../example/advection/parthinput.advection parthenon/time/nlim=10 parthenon/mesh/nx1=256 parthenon/mesh/nx2=128 parthenon/mesh/nx3=64 parthenon/meshblock/nx1=32 parthenon/meshblock/nx2=32 parthenon/meshblock/nx3=32 --kokkos-num-devices=1
+    ```
+
+4.  This will create a bunch of `profile.<n>.<m>.<o>` files. These can be read with `pprof` (prints out a text file) or `paraprof` (visual profiler):
+    *  `pprof > my_profile.txt`
+    *  `paraprof`, then use the File->load option to open the files (if run in the same dir as the `profile.*` files, it loaded them automatically for me)
