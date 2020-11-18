@@ -2,6 +2,8 @@
 
 ## Meeting Notes 
 
+* [11.18.2020](https://github.com/lanl/parthenon/wiki/2020.11.18-Meeting-Notes)
+* [11.04.2020](https://github.com/lanl/parthenon/wiki/2020.11.04-Meeting-Notes)
 * [10.21.2020](https://github.com/lanl/parthenon/wiki/2020.10.21-Meeting-Notes)
 * [10.07.2020](https://github.com/lanl/parthenon/wiki/2020.10.07-Meeting-Notes)
 * [09.23.2020](https://github.com/lanl/parthenon/wiki/2020.09.23-Meeting-Notes)
