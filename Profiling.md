@@ -74,8 +74,8 @@ Now there should be a `my_profile.qdrep` file (that should be copied to system w
 - Go to Tools - Options  and set "Rename CUDA Kernels by NVTX" to "Yes" to get the Kokkos labels shown on the GUI.
 - Open the `my_profile.qdrep` file. The output should look similar to ![](https://user-images.githubusercontent.com/22685568/93839714-d8ef3400-fc5b-11ea-9efa-6896c79d92cd.png)
 
-*Note* that it seems that there's currently a bug that prevents the backtraces for hostcode to be shown properly.
-This has been reported and is currently investigated by the Nsights team. Ask @pgrete for more details.
+*Note* that if the backtraces for hostcode are not shown properly, this is likely related to an old version of the Nsights suite.
+This got fixed and with the newer versions (>2020.4) it has been confirmed to work for Parthenon.
 
 ## Profiling with tau 
 
