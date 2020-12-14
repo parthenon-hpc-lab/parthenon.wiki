@@ -123,20 +123,30 @@ It appears that you have to build your own version of tau with spack, so that ta
 *  and install: `spack install tau+mpi`
 
 
-### Dynamic instrumentation
+### Dynamic instrumentation (`tau_exec`)
 
-1.  Build Parthenon. I don't know if you have to do anything special.
+1.  Build Parthenon. I don't know if you have to do anything special (perhaps turn on debugging symbols).
 
 2.  Load tau: `spack load -r tau+mpi`
 
-3.  Use `tau_exec` to collect profile data, e.g. like this:
+3.  Use `tau_exec` to collect profile data, possibly with some environment variables set that control what information is collected
+    -  `TAU_TRACK_MESSAGES=1`, `TAU_COMM_MATRIX=1` -- seem to be needed to collect MPI communication info to create the communication matrix
+    -  `TAU_PROFILE=1` -- tell tau to collect profiling info, results in a bunch of `profile.<n>.<m>.<o>` files (on by default?)
+    -  `TAU_TRACE=1` -- tell tau to collect traces, results in a bunch of `events.<n>.edf` and `tautrace.<n>.<m>.<o>.trc` files
+    -  example invocation:
     ```
     jsrun -p 2 -g 1 -c 2 -M "-gpu" tau_exec ../../bld/example/advection/advection-example -i ../../example/advection/parthinput.advection parthenon/time/nlim=10 parthenon/mesh/nx1=256 parthenon/mesh/nx2=128 parthenon/mesh/nx3=64 parthenon/meshblock/nx1=32 parthenon/meshblock/nx2=32 parthenon/meshblock/nx3=32 --kokkos-num-devices=1
     ```
 
-4.  This will create a bunch of `profile.<n>.<m>.<o>` files. These can be read with `pprof` (prints out a text file) or `paraprof` (visual profiler):
+4.  The `profile.*` files can be read with `pprof` (prints out a text file) or `paraprof` (visual profiler):
     *  `pprof > my_profile.txt`
-    *  `paraprof`, then use the File->load option to open the files (if run in the same dir as the `profile.*` files, it loaded them automatically for me)
+    *  `paraprof`, then use the File->load option to open the files. If run in the same dir as the `profile.*` files, it loaded them automatically for me; if not, be sure to select the file type as 'Tau profiles' so that all are read.
+
+5.  The `*.trc` and `*.edf` files can be visualized with a number of tools, but usually need to be combined and then converted to a different file format.
+    -  to combine them, run `tau_treemerge.pl` in the directory containing all those files (for one run); this gives you the combined files as `tau.edf` and `tau.trc`
+    -  to convert them to 'slog2' format so that `jumpshot` can open them, use `tau2slog2`:
+       `tau2slog2 tau.trc tau.edf -o tau.slog2` (n.b. this produced an error when I ran it, but also produced a sizable output file, so...)
+       
 
 ## Profiling using Kokkos tools
 
