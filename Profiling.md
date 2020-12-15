@@ -411,11 +411,56 @@ This tells us, for example, that we are spending the majority of the total runti
 Profiling regions are the regions we manually define/introduced using `Kokkos::Profiling::pushRegion("name string");`.
 In addition the Kokkos parallel regions are also automatically profiled and shown (indicated by a `[for]` or `[reduce]` instead of the `[region]` in the output).
 
-*Note* that if a region (or paralel regions) uses less than 0.1% of the total runtime it is *not* displayed (in case you wonder about missing regions).
+*Note* that if a region (or parallel regions) uses less than 0.1% of the total runtime it is *not* displayed (in case you wonder about missing regions).
 
 *Also note* that the default loop pattern on CPU in Parthenon is using a non-Kokkos `for for simd for` style. Therefore the `[for]` related entry is missing and a `[region]` style entry is shown (as we manually add the region information in the abstraction layter with the same name, see [here](https://github.com/lanl/parthenon/blob/a94c6770f3f0a3dfe4e3d585aa322c3e064b0a00/src/kokkos_abstraction.hpp#L284).
 In other words, comparing a GPU to a CPU output will show the same "kernels" but on CPUs kernels may be in the `[region]` or `[for]` category whereas on devices kernels will always be in the `[for]` category.
 
 **Really note** Tracking allocation with the Kokkos tools currently introduces a significant overhead (up to the point that the run freezes on initialization) so that the output from the profiling regions may give a false impression of the hot spots.
-Thus, there'a new "feature" to turn alloation tracking of (merge [#388](https://github.com/lanl/parthenon/pull/388) in your branch and set 
+Thus, there's new "feature" to turn allocation tracking of (merge [#388](https://github.com/lanl/parthenon/pull/388) in your branch and set 
 `export KOKKOS_TRACK_ALLOC_OFF=1` before running a test problem.
+
+5. Compare profiling data using json output
+
+With the "patched" space-time profiling tool of step 2 and the changes of the `pgrete/bench-scripts` branch pulled in (to allow disabling of allocation tracking), we can now collect the performance data in json format.
+For completeness, the commands required are (excluding compilation)
+
+```bash
+# "load" profiling library
+export KOKKOS_PROFILE_LIBRARY=/path/to/kokkos-tools/profiling/space-time-stack/kp_space_time_stack.so
+
+# Enable JSON output
+export KOKKOS_PROFILE_EXPORT_JSON=1
+
+# Disble allocation tracking in Parthenon
+export KOKKOS_TRACK_ALLOC_OFF=1
+
+# Run test
+/usr/bin/mpiexec -n 4 /PATH/TO/PARTHENON/BUILD/example/advection/advection-example -i /PATH/TO/PARTHENON/ROOT/tst/regression/test_suites/output_hdf5/parthinput.advection parthenon/job/problem_id=advection_3d parthenon/mesh/numlevel=2 parthenon/mesh/nx1=32 parthenon/meshblock/nx1=8 parthenon/mesh/nx2=32 parthenon/meshblock/nx2=8 parthenon/mesh/nx3=32 parthenon/meshblock/nx3=8 parthenon/time/integrator=rk1 Advection/cfl=0.3 parthenon/output0/dt=-1.0 
+```
+
+In addition to the standard profiling text output on the terminal, there is now a new `spacetime.json` file containing the profiling data in json format.
+
+*Note* currently the filename is fixed to `spacetime.json` and the content overriden on each invocation.
+
+The structure of the entry is as follows
+
+```text
+{
+"average-time" : 3.29e-01,           # average walltime in seconds per call
+"percent" : 14.1,                    # percentage of walltime spent relative to the _entire_ run
+"percent-kokkos" : 6.9,              # percentage of time spent in Kokkos in this entry
+"imbalance" : 6.8,                   # MPI imbalance
+"remainder" : 75.7,
+"kernels-per-second" : 5.22e+05,
+"number-of-calls" : 12041,
+"name" : "Task_SendBoundaryBuffers", # name or the Kokkos/par_for kernel or region
+"parent-id" : "0x55e57c6a96a0",      # the unique id of the higher level region, needed to reconstruct a nested call hierarchy such as a top down tree
+"id" : "0x55e57cdfb480",             # a unique id
+"kernel-type" : "region"             # type could be "region", "for", "reduce", "scan", or "copy"
+}
+```
+
+An example of how create a comparative figure of two profiles can be found [here](https://github.com/lanl/parthenon/tree/pgrete/bench-scripts/scripts/benchmarking)
+
+![image](https://user-images.githubusercontent.com/22685568/102264175-8f8a4a00-3f15-11eb-95c1-ca71eb011c94.png)
