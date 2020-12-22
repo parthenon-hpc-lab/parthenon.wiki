@@ -147,6 +147,29 @@ It appears that you have to build your own version of tau with spack, so that ta
     -  to convert them to 'slog2' format so that `jumpshot` can open them, use `tau2slog2`:
        `tau2slog2 tau.trc tau.edf -o tau.slog2` (n.b. this produced an error when I ran it, but also produced a sizable output file, so...)
        
+## Profiling with hpctoolkit
+
+It appears that `hpctoolkit` may be an easy way to collect hardware counter data (e.g. for manual roofline model construction, etc.)
+
+_THIS IS A DRAFT, TO BE UPDATED/COMPLETED LATER_
+
+on rzAnsel:
+```bash
+module load hpctoolkit
+lalloc 1 -W 200
+hpcrun -L $MYWS/repos/parthenon/build-buffer-in-one/example/advection/advection-example ##Gives available counters, not just PAPI, but not all profilable
+papi_event_chooser PAPI_TOT_INS PAPI_TOT_CYC PAPI_L3_DCR PAPI_FP_OPS ##make sure these papi events can be collected at the same time
+lrun -n 2 -g 1 -c 1 -M "-gpu" hpcrun -e PAPI_TOT_INS -e PAPI_TOT_CYC -e PAPI_L3_DCR -e PAPI_FP_OPS $MYWS/repos/parthenon/build-buffer-in-one/example/advection/advection-example -i $MYWS/repos/parthenon/runs/parthinput.advection parthenon/time/nlim=10 parthenon/mesh/nx1=512 parthenon/mesh/nx2=256 parthenon/mesh/nx3=256
+hpcstruct $MYWS/repos/parthenon/build-buffer-in-one/example/advection/advection-example ##takes a min or so
+hpcprof -S advection-example.hpcstruct -I $MYWS/repos/parthenon/example/advection/ hpctoolkit-advection-example-measurements-626723
+hpcviewer hpctoolkit-advection-example-database-626723 ##need working x11 windows
+# Can do, e.g.:
+#  -  select 'flat view'
+#     -  navigate down to a function/loop of interest, see source code
+#  -  remove all the inclusive '(I)' columns from view
+#  -  calculate IPC (instructions per cycle): select 'f(x)' button, follow instructions
+```
+
 
 ## Profiling using Kokkos tools
 
