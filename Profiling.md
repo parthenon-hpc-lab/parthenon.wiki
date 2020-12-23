@@ -153,6 +153,8 @@ It appears that `hpctoolkit` may be an easy way to collect hardware counter data
 
 _THIS IS A DRAFT, TO BE UPDATED/COMPLETED LATER_
 
+The actually helpful User Guide: [HPCToolkit-users-manual.pdf](http://hpctoolkit.org/manual/HPCToolkit-users-manual.pdf)
+
 on rzAnsel:
 ```bash
 module load hpctoolkit
