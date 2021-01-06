@@ -27,8 +27,9 @@ srun -n 1 --cpu_bind=cores advixe-cl -collect survey --project-dir ./my_rl -sear
 Part 2:
 
 ```
-srun -n 1 --cpu_bind=cores advixe-cl -collect tripcounts -flop --project-dir ./my_rl -search-dir all:r=$HOME/parthnstuff/parth2/buildcsdlk/ -- $HOME/parthnstuff/parth2/buildcsdlk/example/advection/advection-example -i ./parthinput.advection
+srun -n 1 --cpu_bind=cores advixe-cl -collect tripcounts -flop [-stacks] --project-dir ./my_rl -search-dir all:r=$HOME/parthnstuff/parth2/buildcsdlk/ -- $HOME/parthnstuff/parth2/buildcsdlk/example/advection/advection-example -i ./parthinput.advection
 ```
+N.b.: add the `-stacks` option if you want to collect the callstacks as well.
 
 ## Step 3: Analyse Data In GUI:
 
