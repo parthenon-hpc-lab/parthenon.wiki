@@ -5,8 +5,8 @@
     "data": [
         {
             "test": "advection_performance",
-            "mesh_blocks": "[256. 128.  64.  32.  16.]",
-            "zone_cycles": "[9.38e+08 5.78e+08 1.21e+08 1.56e+07 1.95e+06]"
+            "mesh_blocks": null,
+            "zone_cycles": null
         }
     ]
 }
