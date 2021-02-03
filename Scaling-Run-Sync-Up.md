@@ -31,7 +31,7 @@ American Flag simulation.
 
 Variables:
 - AMR vs. uni-grid (same level of max refinement)
-- 2 vs. 4 cell ghost zones
+- (put this off - communication in integration not working for 4 ghost zones) 2 vs. 4 cell ghost zones
 
 We'd like to do a comparison of two different ghost zone sizes 2 vs. 4 for integration (cuts communications with bigger ghost zones). We need to think about this affects problem scaling since ghost zones can have an outsize effect on memory usage.
 
