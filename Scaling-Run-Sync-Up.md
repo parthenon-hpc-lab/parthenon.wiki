@@ -27,7 +27,9 @@ Previous discussion: https://github.com/lanl/parthenon/issues/301
 
 Problem: Multi-material mixing problem. Kelvin-Helmholtz
 
-American Flag simulation.
+SImulations to run:
+1) "American Flag" multi-material simulation. (uni-grid only)
+2) 3D blast wave single-material simulation. (AMR and uni-grid)
 
 Variables:
 - AMR vs. uni-grid (same level of max refinement)
