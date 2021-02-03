@@ -23,7 +23,7 @@ We will reproduce an existing problem Galen has already run.
 
 Previous discussion: https://github.com/lanl/parthenon/issues/301
 
-Will finish instructions for Galen to run simulation by Thursday, 2/4 morning.
+Will finish instructions for Galen to run simulation by Thursday, 2/4.
 
 Add some capabilities to print more precise timers (e.g. simulation vs. amr vs. mesh infrastructure).
 
