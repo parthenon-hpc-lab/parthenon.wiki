@@ -27,6 +27,8 @@ Previous discussion: https://github.com/lanl/parthenon/issues/301
 
 Problem: Multi-material mixing problem. Kelvin-Helmholtz
 
+American Flag simulation.
+
 Variables:
 - AMR vs. uni-grid (same level of max refinement)
 - 2 vs. 4 cell ghost zones
