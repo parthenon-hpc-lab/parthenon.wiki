@@ -23,11 +23,13 @@ We will reproduce an existing problem Galen has already run.
 
 Previous discussion: https://github.com/lanl/parthenon/issues/301
 
+Will finish instructions for Galen to run simulation by Thursday, 2/4 morning.
+
 ## RIOT
 
 Problem: Multi-material mixing problem. Kelvin-Helmholtz
 
-SImulations to run:
+Simulations to run:
 1) "American Flag" multi-material simulation. (uni-grid only)
 2) 3D blast wave single-material simulation. (AMR and uni-grid)
 
