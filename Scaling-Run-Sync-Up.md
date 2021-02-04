@@ -19,6 +19,8 @@ Recommend: Set `PARTHENON_DISABLE_HDF5=ON`.
 
 ## AthenaPK
 
+[[AthenaPK scaling instructions]]
+
 We will reproduce an existing problem Galen has already run.
 
 Previous discussion: https://github.com/lanl/parthenon/issues/301
