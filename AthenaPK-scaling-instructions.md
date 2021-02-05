@@ -24,7 +24,7 @@ make -j8 athenaPK
 
 ## Building on RZAnsel
 
-````
+```bash
 # get source
 git clone https://gitlab.com/theias/hpc/jmstone/athena-parthenon/athenapk.git athenaPK
 cd athenaPK
@@ -42,10 +42,11 @@ cmake --build build
 
 ## Scaling instructions
 
-### Static, uniform mesh scalig
+### Static, uniform mesh scaling (basic instructions - don't use)
 
 - For static meshes we'll use a workload of 256^3 cells per GPU
 - Adjust launch command as needed (e.g., use `-M "-gpu"` parameter of `jsrun` instead of `MY_SPECTRUM_OPTIONS` environment variable)
+
 ```bash
 # enable Cuda aware MPI
 export MY_SPECTRUM_OPTIONS="--gpu"
@@ -88,12 +89,13 @@ ibrun -n 32 ./src/athenaPK -i ../inputs/advection_3d.in parthenon/meshblock/nx1=
 ```
 
 ### Python script for weak scaling
+
 ```python
 # default
 mb = 256  # MeshBlock size, used for x,y,z
 mx = 256  # x Mesh size 
-my = 256  # x Mesh size 
-mz = 256  # x Mesh size 
+my = 256  # y Mesh size 
+mz = 256  # z Mesh size 
 nlim = 10  # max number of cycles for sim
 refinement = 'none' # static, uniform mesh
 nodes = 1 # number of nodes to be used
