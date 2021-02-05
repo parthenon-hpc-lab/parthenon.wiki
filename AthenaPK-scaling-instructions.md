@@ -22,6 +22,23 @@ cmake -DMACHINE_CFG=$(pwd)/../external/parthenon/cmake/machinecfg/Summit.cmake .
 make -j8 athenaPK
 ```
 
+## Building on RZAnasel
+
+````
+# get source
+git clone https://gitlab.com/theias/hpc/jmstone/athena-parthenon/athenapk.git athenaPK
+cd athenaPK
+
+# change to branch for scaling test
+git checkout pgrete/pack-in-one
+
+# get submodules (mainly Kokkos and Parthenon)
+git submodule init
+git submodule update
+
+cmake -S. -B build -DCMAKE_TOOLCHAIN_FILE=$(pwd)/external/parthenon/cmake/machinecfg/RZAnsel.cmake
+cmake --build build
+```
 
 ## Scaling instructions
 
