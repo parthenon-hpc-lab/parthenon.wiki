@@ -87,4 +87,70 @@ ibrun -n 32 ./src/athenaPK -i ../inputs/advection_3d.in parthenon/meshblock/nx1=
 # should be about 3.2e8 zone-cycles/wsec_step
 ```
 
+### Python script for weak scaling
+```python
+# default
+mb = 256  # MeshBlock size, used for x,y,z
+mx = 256  # x Mesh size 
+my = 256  # x Mesh size 
+mz = 256  # x Mesh size 
+nlim = 10  # max number of cycles for sim
+refinement = 'none' # static, uniform mesh
+nodes = 1 # number of nodes to be used
+max_nodes = 2048 # scale up to this number of nodes
+
+cmd_str = " ./src/athenaPK "
+
+input_str = " -i ../inputs/advection_3d.in "
+
+param_str = lambda: f' parthenon/meshblock/nx1={mb:d} parthenon/meshblock/nx2={mb:d} parthenon/meshblock/nx3={mb:d} parthenon/time/nlim={nlim:d} parthenon/mesh/nx1={mx:d} parthenon/mesh/nx2={my:d} parthenon/mesh/nx3={mz:d} parthenon/mesh/refinement={refinement:s} '
+
+machine = 'Summit_4_GPUs_per_node'
+
+if machine == 'Summit_4_GPUs_per_node':
+  print("Configuration for Summit using 4 GPUs per node to mirror Sierra")
+  print("############## ENVIRONMENT ###############")
+  print("export KOKKOS_NUM_DEVICES=2")
+  tasks_per_gpu = 1 
+  init_mx = 512 
+  init_my = 512 
+  init_mz = 256 
+  gpus_per_node = 4 
+  launch_str = lambda: f"jsrun --nrs {2*nodes} --tasks_per_rs {2*tasks_per_gpu} --cpu_per_rs 21 --gpu_per_rs 3 --rs_per_host 2 --smpiargs=-gpu"
+
+
+
+for tasks_per_gpu in [1, 4]: 
+  for mb in [128, 256]:
+    mx = init_mx
+    my = init_my
+    mz = init_mz
+    nodes = 1 
+    
+    # ensure that there's at leat one task per meshblock 
+    if tasks_per_gpu*gpus_per_node > (init_mx/mb)*(init_my/mb)*(init_mz/mb):
+      continue
+    print("##########################################")
+    print(f"\nWeak static uniform grid scaling with one  {mb}^3 meshblock per device. MPS oversub. = {tasks_per_gpu}.")
+    log_str = lambda: f' |tee weak_static.out.nodes_{nodes}-mb_{mb}-mps_{tasks_per_gpu}\n'
+    while True:
+      print(launch_str() + cmd_str + input_str + param_str() + log_str())
+      mx *= 2
+      nodes *= 2
+      if nodes > max_nodes:
+        break
+      print(launch_str() + cmd_str + input_str + param_str() + log_str())
+      my *= 2
+      nodes *= 2
+      if nodes > max_nodes:
+        break
+      print(launch_str() + cmd_str + input_str + param_str() + log_str())
+      mz *= 2
+      nodes *= 2
+      if nodes > max_nodes:
+        break
+
+```
+
 ### To be continued...
+
