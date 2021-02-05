@@ -22,7 +22,7 @@ cmake -DMACHINE_CFG=$(pwd)/../external/parthenon/cmake/machinecfg/Summit.cmake .
 make -j8 athenaPK
 ```
 
-## Building on RZAnasel
+## Building on RZAnsel
 
 ````
 # get source
