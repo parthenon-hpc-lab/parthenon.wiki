@@ -107,34 +107,43 @@ input_str = " -i ../inputs/advection_3d.in "
 
 param_str = lambda: f' parthenon/meshblock/nx1={mb:d} parthenon/meshblock/nx2={mb:d} parthenon/meshblock/nx3={mb:d} parthenon/time/nlim={nlim:d} parthenon/mesh/nx1={mx:d} parthenon/mesh/nx2={my:d} parthenon/mesh/nx3={mz:d} parthenon/mesh/refinement={refinement:s} '
 
-machine = 'Summit_4_GPUs_per_node'
+machine = 'RZAnsel'
 
 if machine == 'Summit_4_GPUs_per_node':
   print("Configuration for Summit using 4 GPUs per node to mirror Sierra")
   print("############## ENVIRONMENT ###############")
   print("export KOKKOS_NUM_DEVICES=2")
-  tasks_per_gpu = 1 
-  init_mx = 512 
-  init_my = 512 
-  init_mz = 256 
-  gpus_per_node = 4 
+  tasks_per_gpu = 1
+  init_mx = 512
+  init_my = 512
+  init_mz = 256
+  gpus_per_node = 4
   launch_str = lambda: f"jsrun --nrs {2*nodes} --tasks_per_rs {2*tasks_per_gpu} --cpu_per_rs 21 --gpu_per_rs 3 --rs_per_host 2 --smpiargs=-gpu"
 
+elif machine == 'RZAnsel':
+  print("Configuration for RZAnsel using 4 GPUs per node")
+  print("############## ENVIRONMENT ###############")
+  print("export KOKKOS_NUM_DEVICES=1")
+  init_mx = 512
+  init_my = 512
+  init_mz = 256
+  gpus_per_node = 4
+  launch_str = lambda: f"lrun -N {nodes} -T {gpus_per_node*tasks_per_gpu} -g 1 -M \"-gpu\""
 
 
-for tasks_per_gpu in [1, 4]: 
+for tasks_per_gpu in [1]:
   for mb in [128, 256]:
     mx = init_mx
     my = init_my
     mz = init_mz
-    nodes = 1 
-    
+    nodes = 1
+
     # ensure that there's at leat one task per meshblock 
     if tasks_per_gpu*gpus_per_node > (init_mx/mb)*(init_my/mb)*(init_mz/mb):
       continue
     print("##########################################")
-    print(f"\nWeak static uniform grid scaling with one  {mb}^3 meshblock per device. MPS oversub. = {tasks_per_gpu}.")
-    log_str = lambda: f' |tee weak_static.out.nodes_{nodes}-mb_{mb}-mps_{tasks_per_gpu}\n'
+    print(f"\n# Weak static uniform grid scaling with one  {mb}^3 meshblock per device. MPS oversub. = {tasks_per_gpu}.")
+    log_str = lambda: f' |tee weak_static.out.nodes_{nodes}-mb_{mb}-mps_{tasks_per_gpu}\n' 
     while True:
       print(launch_str() + cmd_str + input_str + param_str() + log_str())
       mx *= 2
@@ -151,6 +160,7 @@ for tasks_per_gpu in [1, 4]:
       nodes *= 2
       if nodes > max_nodes:
         break
+
 
 ```
 
