@@ -34,3 +34,4 @@
 ## Misc.
 
 * [Profiling instructions](https://github.com/lanl/parthenon/wiki/Profiling)
+* [Argonne 2021 GPU Hackathon](https://github.com/lanl/parthenon/wiki/Argonne-2021-GPU-Hackathon)
