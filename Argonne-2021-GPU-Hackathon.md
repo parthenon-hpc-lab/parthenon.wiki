@@ -100,3 +100,34 @@ For the config files provided above on ThetaGPU
 Note, that the ratio should interpreted with care (there's little "computation" and lots of (host) "management" tasks in the load balancing and refinement so it's not a fair comparison).
 
 You may also notice that the startup time on GPUs is significantly longer than on host only, which is likely also related to the mesh initialization that also includes refinement and creating lots of blocks (and thus memory allocations).
+
+## Collecting profiling data
+
+1. Build the connector (which allows named regions and kernel names to be properly shown in the profiler rather than the long names deduced from the templates)
+
+```bash
+git clone https://github.com/kokkos/kokkos-tools.git
+cd kokkos-tools/profiling/nvprof-connector
+export CUDA_ROOT=/usr/local/cuda
+make
+```
+Now there should be a `kp_nvprof_connector.so` file.
+
+3. Collect the data (using [Nsight Systems](https://developer.nvidia.com/nsight-systems) as `nvprof` and `nvvp` are deprecated)
+
+```bash
+# "enable" the Kokkos profiling tool
+export KOKKOS_PROFILE_LIBRARY=/PATH/TO/kokkos-tools/profiling/nvprof-connector/kp_nvprof_connector.so
+
+
+# collect the actual data
+nsys profile -o my_profile ./example/advection/advection-example -i /grand/gpu_hack/parthenon/ref/parthinput.block16
+```
+
+Now there should be a `my_profile.qdrep` file (that should be copied to system with a desktop environment).
+
+4. Analyze the data
+
+- Start the GUI (`nsys-ui`)
+- Go to Tools - Options  and set "Rename CUDA Kernels by NVTX" to "Yes" to get the Kokkos labels shown on the GUI.
+
