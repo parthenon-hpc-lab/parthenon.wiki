@@ -1,12 +1,12 @@
 {
-    "commit sha": "e5647d82357c1e2b4046f23148ea1ea42b21bc0e",
+    "commit sha": "183debdf18f7883016168512da2aadd2648df95f",
     "branch": "JoshuaSBrown/app_for_parthenon",
-    "date": "2021-04-13 00:52:45",
+    "date": "2021-04-13 16:17:20",
     "data": [
         {
             "test": "advection_performance",
             "mesh_blocks": "[256. 128.  64.  32.  16.]",
-            "zone_cycles": "[9.32e+08 5.72e+08 1.24e+08 1.62e+07 2.09e+06]"
+            "zone_cycles": "[9.36e+08 5.69e+08 1.24e+08 1.63e+07 2.01e+06]"
         }
     ]
 }
