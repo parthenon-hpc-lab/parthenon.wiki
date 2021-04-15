@@ -1,12 +1,26 @@
-{
-    "commit sha": "e6bcd06430b6721676b2f262b6f2c97d6fdc6aaa",
-    "branch": "JoshuaSBrown/app_for_parthenon",
-    "date": "2021-04-15 11:13:28",
-    "data": [
-        {
-            "test": "advection_performance",
-            "mesh_blocks": "[256. 128.  64.  32.  16.]",
-            "zone_cycles": "[9.28e+08 5.62e+08 1.18e+08 1.56e+07 2.01e+06]"
-        }
-    ]
-}
+[
+    {
+        "commit sha": "e6bcd06430b6721676b2f262b6f2c97d6fdc6aaa",
+        "branch": "JoshuaSBrown/app_for_parthenon",
+        "date": "2021-04-15 11:13:28",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[9.28e+08 5.62e+08 1.18e+08 1.56e+07 2.01e+06]"
+            }
+        ]
+    },
+    {
+        "commit sha": "a193e1f98bfb4f6c0688b99267829a78bd8541f3",
+        "branch": "JoshuaSBrown/app_for_parthenon",
+        "date": "2021-04-15 15:31:03",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[9.34e+08 5.59e+08 1.20e+08 1.58e+07 1.97e+06]"
+            }
+        ]
+    }
+]
