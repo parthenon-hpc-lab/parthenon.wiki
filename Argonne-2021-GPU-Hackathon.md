@@ -41,12 +41,15 @@ cd build
 
 # builds for cuda with mpi (default)
 cmake ..
+make
 
 # OR cuda and no mpi
 cmake -DMACHINE_VARIANT=cuda ..
+make
 
 # OR host(gcc) with mpi
 cmake -DMACHINE_VARIANT=mpi ..
+make
 ```
 
 # Test problems
