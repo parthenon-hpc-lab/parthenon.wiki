@@ -37,6 +37,7 @@ git submodule update
 5. Build Parthenon
 ```bash
 mkdir build
+cd build
 
 # builds for cuda with mpi (default)
 cmake ..
