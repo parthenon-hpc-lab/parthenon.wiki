@@ -135,3 +135,161 @@ Now there should be a `my_profile.qdrep` file (that should be copied to system w
 - Start the GUI (`nsys-ui`)
 - Go to Tools - Options  and set "Rename CUDA Kernels by NVTX" to "Yes" to get the Kokkos labels shown on the GUI.
 
+
+# Multi variable test file (single GPU)
+
+```
+<parthenon/job>
+problem_id = advection
+
+<parthenon/mesh>
+refinement = adaptive
+numlevel = 4 
+
+nx1 = 128 
+x1min = -1.50
+x1max = 1.50
+ix1_bc = periodic
+ox1_bc = periodic
+
+nx2 = 128 
+x2min = -1.50
+x2max = 1.50
+ix2_bc = periodic
+ox2_bc = periodic
+
+nx3 = 128 
+x3min = -1.50
+x3max = 1.50
+ix3_bc = periodic
+ox3_bc = periodic
+
+<parthenon/meshblock>
+nx1 = 32
+nx2 = 32
+nx3 = 32
+
+<parthenon/time>
+tlim = 1.0 
+integrator = rk1 
+nlim = 10
+perf_cycle_offset = 1 
+ncycle_out_mesh=-10
+
+<Advection>
+cfl = 0.30
+vx = 1.0 
+vy = 1.0 
+vz = 1.0 
+profile = smooth_gaussian
+ang_2 = 0.0 
+ang_3 = 0.0 
+ang_2_vert = false
+ang_3_vert = false
+amp = 1.0 
+
+refine_tol = 1.050    # control the package specific refinement tagging function
+derefine_tol = 1.001
+compute_error = false
+
+num_vars = 10 # number of variables
+vec_size = 1 # size of each variable
+fill_derived = false # whether to fill one-copy test vars
+buffer_send_pack = true  # send all buffers using packs
+buffer_recv_pack = true  # receive buffers using packs
+buffer_set_pack =  true  # set received buffers using packs
+```
+
+
+- should use about 14G of memory
+- output should look like
+
+```
+#Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+advected_4                Provides,Cell,Independent,FillGhost
+advected_5                Provides,Cell,Independent,FillGhost
+advected_6                Provides,Cell,Independent,FillGhost
+advected_3                Provides,Cell,Independent,FillGhost
+advected_1                Provides,Cell,Independent,FillGhost
+advected_8                Provides,Cell,Independent,FillGhost
+advected_7                Provides,Cell,Independent,FillGhost
+advected_9                Provides,Cell,Independent,FillGhost
+advected                  Provides,Cell,Independent,FillGhost
+advected_2                Provides,Cell,Independent,FillGhost
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+### Warning in Mesh::Initialize
+The number of MeshBlocks increased more than twice during initialization.
+More computing power than you expected may be required.
+### Warning in Mesh::Initialize
+The number of MeshBlocks increased more than twice during initialization.
+More computing power than you expected may be required.
+### Warning in Mesh::Initialize
+The number of MeshBlocks increased more than twice during initialization.
+More computing power than you expected may be required.
+
+Setup complete, executing driver...
+
+cycle=0 time=0.0000000000000000e+00 dt=8.7890624999999991e-04 zone-cycles/wsec_step=0.00e+00 wsec_step=5.40e-03 zone-cycles/wsec=0.00e+00 wsec_AMR=0.00e+00
+---------------------- Current Mesh structure ----------------------
+Root grid = 4 x 4 x 4 MeshBlocks
+Total number of MeshBlocks = 232
+Number of physical refinement levels = 3
+Number of logical  refinement levels = 5
+  Physical level = 0 (logical level = 2): 56 MeshBlocks, cost = 56
+  Physical level = 1 (logical level = 3): 56 MeshBlocks, cost = 56
+  Physical level = 2 (logical level = 4): 56 MeshBlocks, cost = 56
+  Physical level = 3 (logical level = 5): 64 MeshBlocks, cost = 64
+--------------------------------------------------------------------
+cycle=1 time=8.7890624999999991e-04 dt=8.7890624999999991e-04 zone-cycles/wsec_step=0.00e+00 wsec_step=7.78e-01 zone-cycles/wsec=0.00e+00 wsec_AMR=4.65e-06
+cycle=2 time=1.7578124999999998e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=2.05e+07 wsec_step=3.71e-01 zone-cycles/wsec=2.05e+07 wsec_AMR=3.87e-06
+cycle=3 time=2.6367187499999997e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=2.05e+07 wsec_step=3.70e-01 zone-cycles/wsec=2.05e+07 wsec_AMR=3.49e-06
+cycle=4 time=3.5156249999999997e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=2.06e+07 wsec_step=3.70e-01 zone-cycles/wsec=2.06e+07 wsec_AMR=3.61e-06
+cycle=5 time=4.3945312500000000e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=2.06e+07 wsec_step=3.68e-01 zone-cycles/wsec=2.06e+07 wsec_AMR=3.54e-06
+cycle=6 time=5.2734375000000003e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=2.06e+07 wsec_step=3.69e-01 zone-cycles/wsec=2.06e+07 wsec_AMR=3.63e-06
+cycle=7 time=6.1523437500000007e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=2.05e+07 wsec_step=3.70e-01 zone-cycles/wsec=2.34e+06 wsec_AMR=2.88e+00
+-------------- New Mesh structure after (de)refinement -------------
+Root grid = 4 x 4 x 4 MeshBlocks
+Total number of MeshBlocks = 484
+Number of physical refinement levels = 3
+Number of logical  refinement levels = 5
+  Physical level = 0 (logical level = 2): 44 MeshBlocks, cost = 44
+  Physical level = 1 (logical level = 3): 140 MeshBlocks, cost = 140
+  Physical level = 2 (logical level = 4): 140 MeshBlocks, cost = 140
+  Physical level = 3 (logical level = 5): 160 MeshBlocks, cost = 160
+--------------------------------------------------------------------
+cycle=8 time=7.0312500000000010e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=1.18e+07 wsec_step=1.35e+00 zone-cycles/wsec=1.18e+07 wsec_AMR=1.11e-05
+cycle=9 time=7.9101562500000014e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=1.96e+07 wsec_step=8.08e-01 zone-cycles/wsec=1.96e+07 wsec_AMR=9.08e-06
+cycle=10 time=8.7890625000000017e-03 dt=8.7890624999999991e-04 zone-cycles/wsec_step=1.97e+07 wsec_step=8.05e-01 zone-cycles/wsec=1.97e+07 wsec_AMR=8.55e-06
+---------------------- Current Mesh structure ----------------------
+Root grid = 4 x 4 x 4 MeshBlocks
+Total number of MeshBlocks = 484
+Number of physical refinement levels = 3
+Number of logical  refinement levels = 5
+  Physical level = 0 (logical level = 2): 44 MeshBlocks, cost = 44
+  Physical level = 1 (logical level = 3): 140 MeshBlocks, cost = 140
+  Physical level = 2 (logical level = 4): 140 MeshBlocks, cost = 140
+  Physical level = 3 (logical level = 5): 160 MeshBlocks, cost = 160
+--------------------------------------------------------------------
+
+Driver completed.
+time=8.79e-03 cycle=10
+tlim=1.00e+00 nlim=10
+
+Number of MeshBlocks = 484; 420  created, 0 destroyed during this simulation.
+
+walltime used = 8.06e+00
+zone-cycles/wallsecond = 1.16e+07
+```
