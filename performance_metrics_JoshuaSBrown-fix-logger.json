@@ -1,0 +1,12 @@
+{
+    "commit sha": "2e11162674b0c1d6bc7e2def68e0a386fe278375",
+    "branch": "JoshuaSBrown/fix-logger",
+    "date": "2021-05-05 09:46:35",
+    "data": [
+        {
+            "test": "advection_performance",
+            "mesh_blocks": "[256. 128.  64.  32.  16.]",
+            "zone_cycles": "[1.03e+09 5.94e+08 1.26e+08 1.62e+07 2.05e+06]"
+        }
+    ]
+}
