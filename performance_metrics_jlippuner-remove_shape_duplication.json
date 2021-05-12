@@ -1,0 +1,12 @@
+{
+    "commit sha": "c1a12f7b66cd2ab2b56a9653de59c1f628d32aa9",
+    "branch": "jlippuner/remove_shape_duplication",
+    "date": "2021-05-12 13:38:37",
+    "data": [
+        {
+            "test": "advection_performance",
+            "mesh_blocks": "[256. 128.  64.  32.  16.]",
+            "zone_cycles": "[1.01e+09 5.74e+08 1.22e+08 1.60e+07 1.96e+06]"
+        }
+    ]
+}
