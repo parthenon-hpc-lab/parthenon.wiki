@@ -34,5 +34,17 @@
                 "zone_cycles": "[1.02e+09 5.91e+08 1.16e+08 1.61e+07 2.01e+06]"
             }
         ]
+    },
+    {
+        "commit sha": "d5b5f757be68ef83a7574e0cdb8a7ccac9ea36f9",
+        "branch": "develop",
+        "date": "2021-05-13 04:32:44",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.01e+09 5.90e+08 1.25e+08 1.67e+07 2.06e+06]"
+            }
+        ]
     }
 ]
