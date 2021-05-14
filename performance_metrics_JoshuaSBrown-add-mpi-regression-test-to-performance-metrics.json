@@ -1,0 +1,38 @@
+[
+    {
+        "commit sha": "b08665f7e6951b25ed4829054b8a0111b324cef6",
+        "branch": "JoshuaSBrown/add-mpi-regression-test-to-performance-metrics",
+        "date": "2021-05-13 10:33:44",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.01e+09 5.86e+08 1.23e+08 1.61e+07 2.04e+06]"
+            }
+        ]
+    },
+    {
+        "commit sha": "fc73425c4de228b4bcbedc92971bcc0cbd77cd25",
+        "branch": "JoshuaSBrown/add-mpi-regression-test-to-performance-metrics",
+        "date": "2021-05-13 10:59:45",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.01e+09 5.57e+08 1.21e+08 1.60e+07 2.00e+06]"
+            }
+        ]
+    },
+    {
+        "commit sha": "3cefd12f7265a36330b6047ecfdf22643780bfb3",
+        "branch": "JoshuaSBrown/add-mpi-regression-test-to-performance-metrics",
+        "date": "2021-05-14 00:05:27",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.02e+09 5.84e+08 1.22e+08 1.38e+07 2.06e+06]"
+            }
+        ]
+    }
+]
