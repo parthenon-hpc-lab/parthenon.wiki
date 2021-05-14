@@ -1,0 +1,12 @@
+{
+    "commit sha": "e6ccdf64b3963e69aaa91427980741ff71e79fba",
+    "branch": "JoshuaSBrown/add-checksum-bash-uploader",
+    "date": "2021-05-14 10:12:02",
+    "data": [
+        {
+            "test": "advection_performance",
+            "mesh_blocks": "[256. 128.  64.  32.  16.]",
+            "zone_cycles": "[1.02e+09 5.84e+08 1.14e+08 1.59e+07 1.98e+06]"
+        }
+    ]
+}
