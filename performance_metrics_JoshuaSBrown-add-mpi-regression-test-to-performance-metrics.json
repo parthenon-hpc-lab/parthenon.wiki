@@ -51,5 +51,22 @@
                 "zone_cycles": "[1.97e+09 1.01e+09 2.13e+08 2.72e+07 3.16e+06]"
             }
         ]
+    },
+    {
+        "commit sha": "cea93305c6a7534fe9cd5eb1f706a13f4d941892",
+        "branch": "JoshuaSBrown/add-mpi-regression-test-to-performance-metrics",
+        "date": "2021-05-18 17:22:48",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.01e+09 5.84e+08 1.26e+08 1.67e+07 2.07e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.93e+09 9.98e+08 2.07e+08 2.65e+07 2.87e+06]"
+            }
+        ]
     }
 ]
