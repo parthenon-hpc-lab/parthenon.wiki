@@ -55,7 +55,7 @@
             {
                 "test": "advection_performance",
                 "mesh_blocks": "[256. 128.  64.  32.  16.]",
-                "zone_cycles": "[1.01e+09 5.76e+08 1.21e+08 1.56e+07 1.96e+06]"
+                "zone_cycles": "[1.02e+09 5.94e+08 1.19e+08 1.65e+07 2.00e+06]"
             }
         ]
     }
