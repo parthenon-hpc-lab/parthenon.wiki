@@ -1,0 +1,12 @@
+{
+    "commit sha": "72d1ef6a962f23aa56ccda903a631713c59fb5d9",
+    "branch": "JoshuaSBrown/fix-ci-when-rebase-is-used-in-a-pr",
+    "date": "2021-05-19 16:32:53",
+    "data": [
+        {
+            "test": "advection_performance",
+            "mesh_blocks": "[256. 128.  64.  32.  16.]",
+            "zone_cycles": "[1.03e+09 5.85e+08 1.23e+08 1.59e+07 1.98e+06]"
+        }
+    ]
+}
