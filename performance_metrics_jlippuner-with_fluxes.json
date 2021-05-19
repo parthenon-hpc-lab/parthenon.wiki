@@ -1,12 +1,26 @@
-{
-    "commit sha": "62941ba13bb45ce9978de1653d89f9eb224cb475",
-    "branch": "jlippuner/with_fluxes",
-    "date": "2021-05-18 08:22:40",
-    "data": [
-        {
-            "test": "advection_performance",
-            "mesh_blocks": "[256. 128.  64.  32.  16.]",
-            "zone_cycles": "[1.02e+09 5.90e+08 1.24e+08 1.64e+07 2.05e+06]"
-        }
-    ]
-}
+[
+    {
+        "commit sha": "62941ba13bb45ce9978de1653d89f9eb224cb475",
+        "branch": "jlippuner/with_fluxes",
+        "date": "2021-05-18 08:22:40",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.02e+09 5.90e+08 1.24e+08 1.64e+07 2.05e+06]"
+            }
+        ]
+    },
+    {
+        "commit sha": "5dd34e3de158cb3d83df1630816cac2610f7580b",
+        "branch": "jlippuner/with_fluxes",
+        "date": "2021-05-19 15:25:57",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.03e+09 5.94e+08 1.24e+08 1.61e+07 2.00e+06]"
+            }
+        ]
+    }
+]
