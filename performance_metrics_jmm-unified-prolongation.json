@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "1584af175d4d99307e262f7c94e25d6c966568f0",
+        "branch": "jmm/unified-prolongation",
+        "date": "2021-05-27 15:20:13",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.03e+09 5.92e+08 1.23e+08 1.60e+07 2.00e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.94e+09 9.98e+08 1.87e+08 2.74e+07 3.22e+06]"
+            }
+        ]
+    }
+]
