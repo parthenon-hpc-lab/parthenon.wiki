@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "a95c8518284978db2dc48156372bb441303e78da",
+        "branch": "AndrewGaspar/sparse-update",
+        "date": "2021-06-01 09:28:29",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.02e+09 5.35e+08 1.22e+08 1.65e+07 2.04e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.96e+09 1.02e+09 1.92e+08 2.81e+07 2.90e+06]"
+            }
+        ]
+    }
+]
