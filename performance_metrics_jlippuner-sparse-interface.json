@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "fac8da0240903b31a99ecdf3c506ad69380086e3",
+        "branch": "jlippuner/sparse-interface",
+        "date": "2021-06-01 16:03:37",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.03e+09 5.90e+08 1.24e+08 1.57e+07 1.97e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.93e+09 9.92e+08 2.04e+08 2.63e+07 3.11e+06]"
+            }
+        ]
+    }
+]
