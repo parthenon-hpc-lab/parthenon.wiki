@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "5829093e6a4bf7380ac1d9b5b2d9576067ada465",
+        "branch": "jdolence/update_kokkos",
+        "date": "2021-06-02 12:07:02",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.98e+08 4.59e+08 1.15e+08 1.65e+07 1.99e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.54e+09 7.89e+08 1.90e+08 2.67e+07 3.06e+06]"
+            }
+        ]
+    }
+]
