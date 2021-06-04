@@ -1,6 +1,6 @@
 This file is managed by the Parthenon_Github_Metrics_Application.
 
-Date and Time: 2021-06-03 10:49:41
+Date and Time: 2021-06-04 04:42:54
 Commit: 0c9c14d7fc18a894cd44949cbdd61f92dd0d3d04
 
 ![Image](https://github.com/lanl/parthenon/blob/figures/advection_performance_develop_develop.png?raw=true)
