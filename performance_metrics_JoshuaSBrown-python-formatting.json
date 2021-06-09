@@ -1,0 +1,26 @@
+[
+    {
+        "commit sha": "7d957eedaa0ba716ac212408d944f579b78226dd",
+        "branch": "JoshuaSBrown/python-formatting",
+        "date": "2021-06-09 15:42:37",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.03e+09 5.93e+08 1.25e+08 1.61e+07 1.99e+06]"
+            }
+        ]
+    },
+    {
+        "commit sha": "9274638f6ac7c72fbc12262f2c38f2acdc17b4ac",
+        "branch": "JoshuaSBrown/python-formatting",
+        "date": "2021-06-09 16:29:58",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.00e+08 4.42e+08 1.06e+08 1.53e+07 1.87e+06]"
+            }
+        ]
+    }
+]
