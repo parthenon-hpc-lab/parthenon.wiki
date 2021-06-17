@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "00731f9a5d0e8dc81d64f08dfb5deb3761c843cf",
+        "branch": "brryan/particles_bounds",
+        "date": "2021-06-17 11:27:29",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.12e+08 4.59e+08 1.14e+08 1.65e+07 1.99e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.54e+09 8.09e+08 1.84e+08 2.64e+07 2.94e+06]"
+            }
+        ]
+    }
+]
