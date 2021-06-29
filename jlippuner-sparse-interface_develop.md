@@ -1,7 +1,7 @@
 This file is managed by the Parthenon_Github_Metrics_Application.
 
-Date and Time: 2021-06-16 14:40:10
-Commit: c3ef4d9c923c14780237036542c02363b0969e23
+Date and Time: 2021-06-29 09:03:19
+Commit: 842eba94d0cb828d7f29e04beb3d5f573e4c18cd
 
 ![Image](https://github.com/lanl/parthenon/blob/figures/advection_performance_jlippuner-sparse-interface_develop.png?raw=true)
 
