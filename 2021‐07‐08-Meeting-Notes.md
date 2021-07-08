@@ -3,6 +3,7 @@
 - [ ] Individual/group updates
 - [ ] Schedule communication patterns discussion
 - [ ] Paper
+- [ ] Next release
 - [ ] Review non-WIP PR
 
 # Individual/group updates
