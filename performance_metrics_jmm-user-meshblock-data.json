@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "421cd640acda6777f4365498f0badba56323a12e",
+        "branch": "jmm/user-meshblock-data",
+        "date": "2021-07-09 15:12:48",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.97e+08 4.51e+08 1.11e+08 1.59e+07 1.98e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.52e+09 8.03e+08 1.90e+08 2.74e+07 2.89e+06]"
+            }
+        ]
+    }
+]
