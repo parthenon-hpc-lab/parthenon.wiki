@@ -9,7 +9,7 @@ There are multiple kinds of communication performed
 
 ### Ghost-halo exchange
 
-Our GPU-performant ghost halo exchange machinery is mostly in in `src/bvals/cc/bvals_cc_in_one.*`. `MPI_IReceive is called first at the beginning of a cycle. Then `MPI_Start` and `MPI_Test` are used. Buffers are packed and unpacked in a single kernel.
+Our GPU-performant ghost halo exchange machinery is mostly in in `src/bvals/cc/bvals_cc_in_one.*`. `MPI_IReceive` is called first at the beginning of a cycle. Then `MPI_Start` and `MPI_Test` are used. Buffers are packed and unpacked in a single kernel.
 
 ### Flux correction
 
