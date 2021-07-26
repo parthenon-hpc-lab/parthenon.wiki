@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "79f565fb90b55d29c9eec0ad7eb2dd1de3f0ff45",
+        "branch": "jlippuner/verbose",
+        "date": "2021-07-26 17:12:36",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.07e+08 4.46e+08 1.12e+08 1.54e+07 1.86e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.53e+09 7.93e+08 1.85e+08 2.55e+07 2.64e+06]"
+            }
+        ]
+    }
+]
