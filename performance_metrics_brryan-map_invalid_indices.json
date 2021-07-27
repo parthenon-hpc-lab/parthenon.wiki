@@ -15,5 +15,22 @@
                 "zone_cycles": "[1.55e+09 7.83e+08 1.72e+08 2.45e+07 2.69e+06]"
             }
         ]
+    },
+    {
+        "commit sha": "aa69a15f55ed9ff4f22c249aea3d9cef40c23d95",
+        "branch": "brryan/map_invalid_indices",
+        "date": "2021-07-27 16:15:18",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.00e+08 4.30e+08 1.14e+08 1.58e+07 1.87e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.53e+09 7.90e+08 1.85e+08 2.54e+07 2.84e+06]"
+            }
+        ]
     }
 ]
