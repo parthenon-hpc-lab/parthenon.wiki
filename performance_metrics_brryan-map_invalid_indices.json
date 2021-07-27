@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "b324c8280077130177457a03c6f0023fe9452ce5",
+        "branch": "brryan/map_invalid_indices",
+        "date": "2021-07-27 14:03:19",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.99e+08 4.53e+08 1.13e+08 1.57e+07 1.85e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.55e+09 7.83e+08 1.72e+08 2.45e+07 2.69e+06]"
+            }
+        ]
+    }
+]
