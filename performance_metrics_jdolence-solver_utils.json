@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "423c3d54f986f5e255bf073872eb8a7c2b518023",
+        "branch": "jdolence/solver_utils",
+        "date": "2021-08-16 14:49:13",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.22e+08 4.53e+08 1.12e+08 1.55e+07 1.86e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.51e+09 7.95e+08 1.85e+08 2.54e+07 2.55e+06]"
+            }
+        ]
+    }
+]
