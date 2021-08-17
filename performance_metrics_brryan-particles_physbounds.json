@@ -15,5 +15,22 @@
                 "zone_cycles": "[1.54e+09 7.84e+08 1.86e+08 2.52e+07 2.52e+06]"
             }
         ]
+    },
+    {
+        "commit sha": "742b4b1e4df2655a318f9f659a1ee61b439d0b17",
+        "branch": "brryan/particles_physbounds",
+        "date": "2021-08-17 13:04:58",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.09e+08 4.53e+08 1.11e+08 1.52e+07 1.84e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.53e+09 7.95e+08 1.74e+08 2.55e+07 2.51e+06]"
+            }
+        ]
     }
 ]
