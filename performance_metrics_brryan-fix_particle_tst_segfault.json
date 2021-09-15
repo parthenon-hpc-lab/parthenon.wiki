@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "d82d8eb94d4b4982404ff539671dedb60d3d744d",
+        "branch": "brryan/fix_particle_tst_segfault",
+        "date": "2021-09-14 22:00:31",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.10e+08 4.50e+08 1.14e+08 1.58e+07 1.91e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.51e+09 7.95e+08 1.86e+08 2.53e+07 3.03e+06]"
+            }
+        ]
+    }
+]
