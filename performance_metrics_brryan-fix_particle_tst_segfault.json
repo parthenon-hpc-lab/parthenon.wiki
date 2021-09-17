@@ -15,5 +15,22 @@
                 "zone_cycles": "[1.51e+09 7.95e+08 1.86e+08 2.53e+07 3.03e+06]"
             }
         ]
+    },
+    {
+        "commit sha": "0a2925f3f10665b7288f9e084fa9fd6c4dbc8675",
+        "branch": "brryan/fix_particle_tst_segfault",
+        "date": "2021-09-17 12:07:41",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.05e+08 4.58e+08 1.14e+08 1.58e+07 1.86e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.53e+09 7.94e+08 1.82e+08 2.54e+07 2.53e+06]"
+            }
+        ]
     }
 ]
