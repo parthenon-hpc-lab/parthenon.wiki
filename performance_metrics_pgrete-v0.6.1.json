@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "c574b8b4625275b7785acd69e5fa6f89ae294246",
+        "branch": "pgrete/v0.6.1",
+        "date": "2021-09-22 09:20:25",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.09e+08 4.54e+08 1.11e+08 1.53e+07 1.84e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.52e+09 7.91e+08 1.57e+08 2.51e+07 2.98e+06]"
+            }
+        ]
+    }
+]
