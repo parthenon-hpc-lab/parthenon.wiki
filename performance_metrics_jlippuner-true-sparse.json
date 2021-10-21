@@ -134,5 +134,22 @@
                 "zone_cycles": "[1.35e+09 1.18e+09 5.61e+08 1.01e+08 1.39e+07]"
             }
         ]
+    },
+    {
+        "commit sha": "33c155c3f3bb02324c26449ea9c15b359b72d4b9",
+        "branch": "jlippuner/true-sparse",
+        "date": "2021-10-21 14:39:12",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[6.93e+08 6.86e+08 4.21e+08 6.71e+07 9.64e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.33e+09 1.17e+09 5.58e+08 1.01e+08 1.40e+07]"
+            }
+        ]
     }
 ]
