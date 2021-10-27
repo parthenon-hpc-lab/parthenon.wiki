@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "6904b97822ab9522030c36c0bdb5fb4b1d966ec5",
+        "branch": "jlippuner/fix-output-signal",
+        "date": "2021-10-27 14:45:09",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.93e+08 4.56e+08 1.14e+08 1.57e+07 1.90e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.51e+09 7.97e+08 1.85e+08 2.54e+07 2.69e+06]"
+            }
+        ]
+    }
+]
