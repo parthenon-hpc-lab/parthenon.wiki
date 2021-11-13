@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "50511cd74f56ef50c4db6ad0f6d79110522e2f48",
+        "branch": "jmm/get-coordinates",
+        "date": "2021-11-12 17:52:24",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.93e+08 4.51e+08 1.12e+08 1.53e+07 1.83e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.53e+09 7.90e+08 1.83e+08 2.53e+07 2.89e+06]"
+            }
+        ]
+    }
+]
