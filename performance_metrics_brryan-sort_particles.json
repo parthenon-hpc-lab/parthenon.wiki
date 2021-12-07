@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "f04cba821bb8d43761eb9be334dfc393ac652278",
+        "branch": "brryan/sort_particles",
+        "date": "2021-12-07 15:50:18",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[8.01e+08 4.55e+08 1.12e+08 1.45e+07 1.81e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.51e+09 7.93e+08 1.82e+08 2.51e+07 3.01e+06]"
+            }
+        ]
+    }
+]
