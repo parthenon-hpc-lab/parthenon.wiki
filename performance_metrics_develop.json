@@ -966,5 +966,22 @@
                 "zone_cycles": "[1.50e+09 7.90e+08 1.85e+08 2.51e+07 2.67e+06]"
             }
         ]
+    },
+    {
+        "commit sha": "3c620221ed9a693c19a36ec4dcb9df07dd159264",
+        "branch": "develop",
+        "date": "2022-01-27 04:25:05",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.05e+08 6.88e+08 4.10e+08 6.45e+07 9.13e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.33e+09 1.12e+09 5.52e+08 9.85e+07 1.36e+07]"
+            }
+        ]
     }
 ]
