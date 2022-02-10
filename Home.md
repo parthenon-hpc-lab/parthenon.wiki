@@ -1,6 +1,7 @@
 [Publications and Presentations](https://github.com/lanl/parthenon/wiki/Meetings,-Publications,-and-Presentations)
 
 ## Meeting Notes 
+* [02.10.2022](https://github.com/lanl/parthenon/wiki/2022.02.10-Meeting-Notes)
 * [01.27.2022](https://github.com/lanl/parthenon/wiki/2022.01.27-Meeting-Notes)
 * [01.13.2022](https://github.com/lanl/parthenon/wiki/2022.01.13-Meeting-Notes)
 * [12.16.2021](https://github.com/lanl/parthenon/wiki/2021.12.16-Meeting-Notes)
