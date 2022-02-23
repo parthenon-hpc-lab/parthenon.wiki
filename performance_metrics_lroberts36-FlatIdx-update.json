@@ -15,5 +15,22 @@
                 "zone_cycles": "[1.34e+09 1.17e+09 5.49e+08 9.79e+07 1.36e+07]"
             }
         ]
+    },
+    {
+        "commit sha": "4efc12895aa127b6001f65156ba52e55066a505f",
+        "branch": "lroberts36/FlatIdx-update",
+        "date": "2022-02-23 15:31:21",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.00e+08 6.93e+08 4.12e+08 7.25e+07 9.08e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.34e+09 1.18e+09 5.51e+08 9.74e+07 1.35e+07]"
+            }
+        ]
     }
 ]
