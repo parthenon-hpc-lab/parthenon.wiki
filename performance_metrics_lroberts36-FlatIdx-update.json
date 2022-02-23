@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "9c802859bc11ed77294c3c58ed919bbba46dd2f9",
+        "branch": "lroberts36/FlatIdx-update",
+        "date": "2022-02-23 13:10:35",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.06e+08 6.85e+08 4.07e+08 7.26e+07 9.05e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.34e+09 1.17e+09 5.49e+08 9.79e+07 1.36e+07]"
+            }
+        ]
+    }
+]
