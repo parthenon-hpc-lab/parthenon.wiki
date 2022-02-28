@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "ea17e5a00c80347ca3d9276bcb5fe5d409da1683",
+        "branch": "brryan/swarm_vector_data",
+        "date": "2022-02-28 15:06:05",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[7.00e+08 6.87e+08 4.10e+08 7.28e+07 9.09e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.34e+09 1.13e+09 5.56e+08 9.75e+07 1.35e+07]"
+            }
+        ]
+    }
+]
