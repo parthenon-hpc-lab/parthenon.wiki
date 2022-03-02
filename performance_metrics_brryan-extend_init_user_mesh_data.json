@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "af13d0c7efaa36e50406a2a15b581d391938f8e1",
+        "branch": "brryan/extend_init_user_mesh_data",
+        "date": "2022-03-02 14:52:48",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[6.99e+08 6.88e+08 3.92e+08 7.27e+07 9.04e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.33e+09 1.19e+09 5.48e+08 9.74e+07 1.35e+07]"
+            }
+        ]
+    }
+]
