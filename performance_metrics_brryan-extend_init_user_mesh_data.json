@@ -32,5 +32,22 @@
                 "zone_cycles": "[1.33e+09 1.18e+09 5.52e+08 9.81e+07 1.34e+07]"
             }
         ]
+    },
+    {
+        "commit sha": "6d6e743fffbdaf5624b3fbafccdbe5cba57a3c32",
+        "branch": "brryan/extend_init_user_mesh_data",
+        "date": "2022-03-04 09:43:23",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[6.98e+08 6.82e+08 4.00e+08 7.27e+07 9.05e+06]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.  16.]",
+                "zone_cycles": "[1.34e+09 1.18e+09 5.52e+08 9.77e+07 1.36e+07]"
+            }
+        ]
     }
 ]
