@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "d918cd27dbb357be40d8f9fe8d477895a076f95b",
+        "branch": "brryan/fix_adv_perf",
+        "date": "2022-05-05 13:38:18",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.64e+08 5.53e+08 2.66e+08 8.54e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.31e+09 8.85e+08 4.30e+08 1.01e+08]"
+            }
+        ]
+    }
+]
