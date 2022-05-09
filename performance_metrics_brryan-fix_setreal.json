@@ -15,5 +15,22 @@
                 "zone_cycles": "[1.30e+09 9.10e+08 4.07e+08 1.01e+08 1.51e+07]"
             }
         ]
+    },
+    {
+        "commit sha": "10f83ffb97e8d40b56798ba4a1aa853abdc7b96f",
+        "branch": "brryan/fix_setreal",
+        "date": "2022-05-09 14:54:19",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.90e+08 5.58e+08 2.90e+08 8.56e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.27e+09 9.02e+08 4.30e+08 1.00e+08]"
+            }
+        ]
     }
 ]
