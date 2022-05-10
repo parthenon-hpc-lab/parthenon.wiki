@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "ba19a0ced4fba21cd7ab0931bc8da00affa7f0b2",
+        "branch": "brryan/add_par_scan",
+        "date": "2022-05-10 09:37:28",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.80e+08 5.41e+08 2.84e+08 8.54e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.33e+09 9.44e+08 4.26e+08 9.32e+07]"
+            }
+        ]
+    }
+]
