@@ -66,5 +66,22 @@
                 "zone_cycles": "[1.30e+09 9.11e+08 4.21e+08 9.66e+07]"
             }
         ]
+    },
+    {
+        "commit sha": "e5553962bbd33fe875dde6f5c4efad525209762f",
+        "branch": "brryan/swarm_vector_data",
+        "date": "2022-05-23 10:12:38",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.81e+08 5.37e+08 2.72e+08 8.31e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.31e+09 9.27e+08 4.21e+08 8.71e+07]"
+            }
+        ]
     }
 ]
