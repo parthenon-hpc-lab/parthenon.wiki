@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "64fa36f5b7d1e50f6c903bd276eb8619215fcc15",
+        "branch": "brryan/fix_var_label",
+        "date": "2022-06-02 15:03:29",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[7.04e+08 5.55e+08 2.86e+08 8.43e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.32e+09 9.36e+08 4.29e+08 9.59e+07]"
+            }
+        ]
+    }
+]
