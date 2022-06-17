@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "7cc8dc1942cacce0c8a6a4a98ba7b997b16ec803",
+        "branch": "prolongate-in-one",
+        "date": "2022-06-17 17:17:07",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.88e+08 5.43e+08 2.86e+08 8.38e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.31e+09 9.11e+08 4.25e+08 9.94e+07]"
+            }
+        ]
+    }
+]
