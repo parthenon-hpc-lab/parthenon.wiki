@@ -1213,12 +1213,12 @@
             {
                 "test": "advection_performance",
                 "mesh_blocks": "[256. 128.  64.  32.]",
-                "zone_cycles": "[7.01e+08 5.51e+08 2.88e+08 8.38e+07]"
+                "zone_cycles": "[7.00e+08 5.27e+08 2.83e+08 8.14e+07]"
             },
             {
                 "test": "advection_performance_mpi",
                 "mesh_blocks": "[256. 128.  64.  32.]",
-                "zone_cycles": "[1.32e+09 9.05e+08 4.26e+08 9.04e+07]"
+                "zone_cycles": "[1.32e+09 9.11e+08 4.29e+08 9.98e+07]"
             }
         ]
     }
