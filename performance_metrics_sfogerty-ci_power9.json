@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "97068cafcb7d7eb19773cfd452e1166d405d1f84",
+        "branch": "sfogerty/ci_power9",
+        "date": "2022-07-11 13:29:48",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.98e+08 5.55e+08 2.88e+08 8.43e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.29e+09 9.33e+08 4.29e+08 1.00e+08]"
+            }
+        ]
+    }
+]
