@@ -34,5 +34,7 @@ Extended
 1. Ben Prather (UIUC)
 1. Brian O'Shea (MSU)
 1. Kris Beckwith (Sandia)
+1. Patrick Mullen
+1. Kyle Felker
 1. ...?
  
