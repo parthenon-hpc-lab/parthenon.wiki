@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "42f0125ef2fb01346c0c45d38bf17a5a763e1a36",
+        "branch": "lroberts36/par-array-nd-generic-refactor",
+        "date": "2022-07-14 21:43:10",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.76e+08 5.57e+08 2.89e+08 8.33e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.31e+09 9.20e+08 4.29e+08 8.58e+07]"
+            }
+        ]
+    }
+]
