@@ -15,5 +15,22 @@
                 "zone_cycles": "[1.29e+09 8.96e+08 4.23e+08 1.04e+08]"
             }
         ]
+    },
+    {
+        "commit sha": "f907817cbb3c41f85113ad50a0cae6b0242a75f3",
+        "branch": "lroberts36/sparse-pack",
+        "date": "2022-07-19 20:14:54",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[7.04e+08 5.51e+08 2.82e+08 8.19e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.31e+09 9.26e+08 4.27e+08 1.01e+08]"
+            }
+        ]
     }
 ]
