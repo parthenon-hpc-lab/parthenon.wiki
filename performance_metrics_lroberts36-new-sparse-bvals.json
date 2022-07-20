@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "3f2df2e176e465a4ea969fcb13e2b6ba425e30e9",
+        "branch": "lroberts36/new-sparse-bvals",
+        "date": "2022-07-19 21:26:28",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.96e+08 5.57e+08 2.90e+08 7.91e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.33e+09 9.75e+08 2.00e+08 6.25e+06]"
+            }
+        ]
+    }
+]
