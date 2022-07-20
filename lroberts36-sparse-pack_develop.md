@@ -1,7 +1,7 @@
 This file is managed by the Parthenon_Github_Metrics_Application.
 
-Date and Time: 2022-07-14 15:40:45
-Commit: 2e0e7cb304b5034bf5d37747fec4143b53790a89
+Date and Time: 2022-07-19 20:14:54
+Commit: f907817cbb3c41f85113ad50a0cae6b0242a75f3
 
 ![Image](https://github.com/lanl/parthenon/blob/figures/advection_performance_lroberts36-sparse-pack_develop.png?raw=true)
 
