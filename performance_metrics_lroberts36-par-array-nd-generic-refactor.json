@@ -15,5 +15,22 @@
                 "zone_cycles": "[1.31e+09 9.20e+08 4.29e+08 8.58e+07]"
             }
         ]
+    },
+    {
+        "commit sha": "f4d66f47ab31c77777ff19501bb11874ffd61006",
+        "branch": "lroberts36/par-array-nd-generic-refactor",
+        "date": "2022-07-20 17:38:22",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[7.03e+08 5.24e+08 2.81e+08 8.42e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.30e+09 9.08e+08 4.24e+08 9.07e+07]"
+            }
+        ]
     }
 ]
