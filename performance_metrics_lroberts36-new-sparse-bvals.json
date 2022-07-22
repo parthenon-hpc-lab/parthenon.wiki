@@ -32,5 +32,22 @@
                 "zone_cycles": "[1.21e+09 9.46e+08 4.82e+08 9.99e+07]"
             }
         ]
+    },
+    {
+        "commit sha": "6663507d52fefdde49e89e409bb20818a5dbccee",
+        "branch": "lroberts36/new-sparse-bvals",
+        "date": "2022-07-22 14:52:55",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.94e+08 5.50e+08 2.96e+08 8.45e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.22e+09 9.57e+08 4.93e+08 1.04e+08]"
+            }
+        ]
     }
 ]
