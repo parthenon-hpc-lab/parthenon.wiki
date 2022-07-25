@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "509159465a3404cea004bbfe7bd6f2b8ec433e49",
+        "branch": "lfroberts36/desired-python-modules",
+        "date": "2022-07-25 15:26:07",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.85e+08 5.23e+08 2.80e+08 8.37e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.29e+09 9.41e+08 4.23e+08 9.68e+07]"
+            }
+        ]
+    }
+]
