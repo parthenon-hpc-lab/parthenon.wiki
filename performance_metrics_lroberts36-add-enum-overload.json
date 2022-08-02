@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "ed81ac72ae1a0d5934f5c84d7081b3600a6dbd7e",
+        "branch": "lroberts36/add-enum-overload",
+        "date": "2022-08-01 20:26:25",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[6.85e+08 5.50e+08 2.82e+08 7.30e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.31e+09 9.10e+08 4.31e+08 1.00e+08]"
+            }
+        ]
+    }
+]
