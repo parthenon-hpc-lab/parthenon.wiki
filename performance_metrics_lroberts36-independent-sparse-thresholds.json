@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "ade7452ecc1df83c2a7bf54cea11285bf7da26fd",
+        "branch": "lroberts36/independent-sparse-thresholds",
+        "date": "2022-08-02 18:47:31",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[7.14e+08 5.56e+08 2.91e+08 8.49e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.34e+09 9.73e+08 4.95e+08 1.11e+08]"
+            }
+        ]
+    }
+]
