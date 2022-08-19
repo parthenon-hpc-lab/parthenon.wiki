@@ -1,6 +1,6 @@
 ### Time and place
 
-- Tentative: first full week of Oct (3-7)
+- First full week of Oct (3-7)
 - On-site at LANL
 
 ### Topics 
@@ -24,7 +24,7 @@ Core
 1. Ben Ryan
 1. Galen Shipman
 1. Clell J. Solomon
-1. James M. Stone
+1. (yes) James M. Stone
 1. ...?
 
 Extended
@@ -32,10 +32,10 @@ Extended
 1. Ankush Jain (CMU)
 1. Charles Gammie (UIUC)
 1. Ben Prather (UIUC)
-1. Brian O'Shea (MSU)
-1. Kris Beckwith (Sandia)
-1. Patrick Mullen
-1. Kyle Felker
-1. Andrew Christlieb et al
+1. (waiting for reply) Brian O'Shea (MSU)
+1. (waiting for reply) Kris Beckwith (Sandia)
+1. (yes) Patrick Mullen
+1. (no) Kyle Felker
+1. (waiting for reply) Andrew Christlieb et al
 1. ...?
  
