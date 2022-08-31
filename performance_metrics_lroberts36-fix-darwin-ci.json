@@ -1,0 +1,19 @@
+[
+    {
+        "commit sha": "6abee7f26a4df6ff71394198e47ab35660729c6c",
+        "branch": "lroberts36/fix-darwin-ci",
+        "date": "2022-08-31 11:40:20",
+        "data": [
+            {
+                "test": "advection_performance",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[7.27e+08 5.47e+08 2.90e+08 8.44e+07]"
+            },
+            {
+                "test": "advection_performance_mpi",
+                "mesh_blocks": "[256. 128.  64.  32.]",
+                "zone_cycles": "[1.30e+09 9.68e+08 4.82e+08 9.31e+07]"
+            }
+        ]
+    }
+]
