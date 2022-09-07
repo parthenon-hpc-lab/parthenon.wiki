@@ -2,9 +2,7 @@
 
 - First full week of Oct (3-7)
 - On-site at LANL
-
-#### Travel logistics
-- [[participant's arrival and departure times and dates]]
+- [[Workshop travel logistics]] (date/date of arrival/departure and accommodation of external participants)
 
 
 ### Topics 
