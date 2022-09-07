@@ -3,6 +3,10 @@
 - First full week of Oct (3-7)
 - On-site at LANL
 
+#### Travel logistics
+- [[participant's arrival and departure times and dates]]
+
+
 ### Topics 
 
 - State of the union
