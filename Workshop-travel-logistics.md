@@ -1,3 +1,3 @@
 | Participant  | Arrival | Departure |  Accommodation |
 | ------------- | ------------- | ------------- | ------------- |
-| Philipp G  | Sun Oct 2 - 8pm Santa Fe airport  | tbd (after the weekend) | to be booked |
+| Philipp G  | Sun 2 Oct - 8pm Santa Fe airport  | Tue 11 Oct - 7am ABQ | to be booked |
