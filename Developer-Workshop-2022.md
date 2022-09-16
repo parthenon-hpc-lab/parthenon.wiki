@@ -1,7 +1,7 @@
 ### Time and place
 
 - First full week of Oct (3-7)
-- On-site at LANL
+- On-site at LANL, J. Robert Oppenheimer Study Center, JRO 1&2
 - [[Workshop travel logistics]] (date/date of arrival/departure and accommodation of external participants)
 
 
@@ -12,32 +12,49 @@
 - Open issues and PRs
 - Documentation
 
-### Potential participants
+### Anticipated Attendees
 
-Core
-
-1. Joshua C. Dolence
+1. Kris Beckwith
+1. Adam Dempsey
+1. Vedant Dhruv
+1. Josh Dolence
+1. Tom Gardiner
 1. Forrest Glines
+1. Brian Granzow
 1. Philipp Grete
-1. Daniel Holladay
-1. Christoph Junghans
-1. Jonah M. Miller
-1. Luke Robers
+1. Ankush Jain
+1. Hui Li
+1. Shengtai Li
+1. Quashie Mandela
+1. Jonah Miller
+1. Patrick Mullen
+1. Brian O'Shea
+1. Ben Prather
+1. Luke Roberts
 1. Ben Ryan
-1. Galen Shipman
-1. Clell J. Solomon
-1. (yes) James M. Stone
-1. ...?
+1. Jim Stone
+1. Sriram Swaminarayan
+1. Joseph Weller
+1. Stephen White
 
-Extended
+### Agenda
 
-1. Ankush Jain (CMU)
-1. Charles Gammie (UIUC)
-1. Ben Prather (UIUC)
-1. (waiting for reply) Brian O'Shea (MSU)
-1. (waiting for reply) Kris Beckwith (Sandia)
-1. (yes) Patrick Mullen
-1. (no) Kyle Felker
-1. (waiting for reply) Andrew Christlieb et al
-1. ...?
+The meeting is intended to be only loosely structured.  Roughly, the week will look as follows.
+
+#### Monday, Oct 3
+- Morning arrival for non-LANL folks to get a badge.
+- 9am: Soft start at Hot Rocks Java Cafe for caffeine and discussions before all are badged.
+- Move to meeting room in J. Robert Oppenheimer Study Center, rooms JRO 1&2
+- Intro and welcome
+- Downstream app talks, both existing and planned
+- Short pitches on possible feature/issue targets for the week
+- Discussion of targets and planning for the week
+- Possibly begin hacking
+
+
+#### Tuesday-Friday, Oct 4-7, 9am-5pm
+- Begin the day with outbriefs from prior day's hacking and discussion of topics that came up
+- Hacking
+- Other discussions organized as needed
+
  
