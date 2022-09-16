@@ -14,28 +14,28 @@
 
 ### Anticipated Attendees
 
-1. Kris Beckwith
-1. Adam Dempsey
-1. Vedant Dhruv
-1. Josh Dolence
-1. Tom Gardiner
-1. Forrest Glines
-1. Brian Granzow
-1. Philipp Grete
-1. Ankush Jain
-1. Hui Li
-1. Shengtai Li
-1. Quashie Mandela
-1. Jonah Miller
-1. Patrick Mullen
-1. Brian O'Shea
-1. Ben Prather
-1. Luke Roberts
-1. Ben Ryan
-1. Jim Stone
-1. Sriram Swaminarayan
-1. Joseph Weller
-1. Stephen White
+1. Kris Beckwith (Sandia)
+1. Adam Dempsey (LANL)
+1. Vedant Dhruv (UIUC)
+1. Josh Dolence (LANL)
+1. Tom Gardiner (Sandia)
+1. Forrest Glines (LANL)
+1. Brian Granzow (Sandia)
+1. Philipp Grete (Hamburg Observatory)
+1. Ankush Jain (CMU)
+1. Hui Li (LANL)
+1. Shengtai Li (LANL)
+1. Quashie Mandela (MSU)
+1. Jonah Miller (LANL)
+1. Patrick Mullen (IAS)
+1. Brian O'Shea (MSU)
+1. Ben Prather (LANL)
+1. Luke Roberts (LANL)
+1. Ben Ryan (LANL)
+1. Jim Stone (IAS)
+1. Sriram Swaminarayan (LANL)
+1. Joseph Weller (UIUC)
+1. Stephen White (MSU)
 
 ### Agenda
 
