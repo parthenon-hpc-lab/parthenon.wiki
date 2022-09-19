@@ -35,6 +35,7 @@
 1. Jim Stone (IAS)
 1. Sriram Swaminarayan (LANL)
 1. Joseph Weller (UIUC)
+1. Carolyn Wendeln (MSU)
 1. Stephen White (MSU)
 
 ### Agenda
