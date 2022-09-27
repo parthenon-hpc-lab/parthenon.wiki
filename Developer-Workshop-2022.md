@@ -9,8 +9,15 @@
 
 - State of the union
 - Next "big" features/improvements, see also [earlier meeting notes](https://github.com/lanl/parthenon/wiki/2022.03.03-Meeting-Notes#next-priorities)
+  - In-situ analysis [#728](../../issues/728)
+  - global reduction to arrays (Forrest added those to AthenaPK)
 - Open issues and PRs
+  - prolongation/restriction
 - Documentation
+- Administrative
+  - future zoom link
+  - future meeting time
+  - official mailing list
 
 ### Anticipated Attendees
 
