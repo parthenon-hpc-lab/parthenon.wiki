@@ -4,6 +4,7 @@
 Overview [here](https://github.com/lanl/parthenon/wiki/Developer-Workshop-2022)
 
 ## Meeting Notes
+* [10.27.2022](https://github.com/lanl/parthenon/wiki/2022.10.27-Meeting-Notes)
 * [09.22.2022](https://github.com/lanl/parthenon/wiki/2022.09.22-Meeting-Notes)
 * [09.01.2022](https://github.com/lanl/parthenon/wiki/2022.09.01-Meeting-Notes)
 * [08.11.2022](https://github.com/lanl/parthenon/wiki/2022.08.11-Meeting-Notes)
