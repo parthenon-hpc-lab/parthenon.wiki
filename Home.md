@@ -1,7 +1,11 @@
-[Publications and Presentations](https://github.com/lanl/parthenon/wiki/Meetings,-Publications,-and-Presentations)
+## Parthenon Documentation
+`Parthenon` documentation is hosted [here](https://parthenon-hpc-lab.github.io/parthenon/develop/index.html).
+
+## Publications and Presentations
+An incomplete listing of `Parthenon`-related publications/presentations can be found [here](https://github.com/lanl/parthenon/wiki/Meetings,-Publications,-and-Presentations).
 
 ## Developer Workshop 2022
-Overview [here](https://github.com/lanl/parthenon/wiki/Developer-Workshop-2022)
+Overview [here](https://github.com/lanl/parthenon/wiki/Developer-Workshop-2022).
 
 ## Meeting Notes
 * [06.15.2023](https://github.com/parthenon-hpc-lab/parthenon/wiki/2023.06.15-Meeting-Notes)
