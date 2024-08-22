@@ -8,6 +8,7 @@ An incomplete listing of `Parthenon`-related publications/presentations can be f
 Overview [here](https://github.com/lanl/parthenon/wiki/Developer-Workshop-2022).
 
 ## Meeting Notes
+* [08.22.2024](https://github.com/parthenon-hpc-lab/parthenon/wiki/2024.08.22-Meeting-Notes)
 * [08.08.2024](https://github.com/parthenon-hpc-lab/parthenon/wiki/2024.08.08-Meeting-Notes)
 * [07.25.2024](https://github.com/parthenon-hpc-lab/parthenon/wiki/2024.07.25-Meeting-Notes)
 * [06.20.2024](https://github.com/parthenon-hpc-lab/parthenon/wiki/2024.06.20-Meeting-Notes)
