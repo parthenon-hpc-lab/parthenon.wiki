@@ -1,5 +1,3 @@
-# TACC Open Hackathon 2024 Planning
-
 Some notes for organizing our efforts
 
 !!! Need at least three people for every day
