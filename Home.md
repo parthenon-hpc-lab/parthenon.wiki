@@ -4,6 +4,9 @@
 ## Publications and Presentations
 An incomplete listing of `Parthenon`-related publications/presentations can be found [here](https://github.com/lanl/parthenon/wiki/Meetings,-Publications,-and-Presentations).
 
+## TACC Open Hackathon 2024
+[Planning notes](https://github.com/parthenon-hpc-lab/parthenon/wiki/TACC-Open-Hackathon-2024)
+
 ## Developer Workshop 2022
 Overview [here](https://github.com/lanl/parthenon/wiki/Developer-Workshop-2022).
 
