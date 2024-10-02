@@ -26,6 +26,7 @@ Some notes for organizing our efforts
 * Per-boundary kernel launches? Or use new par_for_outer
 * Autotuning in Kokkos
 * Ask Forrest how we can leverage Grace-Hopper features
+* Ask Forrest about a more formal way of switching between a default Kokkos backend and optional hardware (e.g. CUDA)-specific specializations for performance tuning.
 
 ## Our proposed work
 * Create simple test problems (with/without sparse fields?) that illustrate this issue at scale
