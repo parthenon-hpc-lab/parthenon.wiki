@@ -81,6 +81,7 @@ Some notes for organizing our efforts
 
 - Secondary goal interests
   - Single-meshblock bottlenecks
+  - Interface for downstreams to add CUDA async copies?
 
 ## Jonah
 
