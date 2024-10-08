@@ -2,7 +2,7 @@ Some notes for organizing our efforts
 
 !!! Need at least three people for every day
 
-## Agenda (all times CST)
+# Agenda (all times CST)
 * Tues Oct 8 10 AM – 11:30 AM online
   * Meet with mentor
 * Tues Oct 15 9 AM – 5 PM online
@@ -12,26 +12,77 @@ Some notes for organizing our efforts
 * Tues Oct 22 – Thurs Oct 24 9 AM – 5 PM hybrid
   * Work on code with mentor
 
-## Our problem
-* Parthenon codes (especially ones that aren’t AthenaPK) scale poorly (~75% efficiency) on GPU clusters, especially with small meshblocks – highest priority
-* Single precision?
-* Multigrid performance
-* Automated performance regression testing
-* Optimize kernel launch properties for few large meshblocks
-* AMD communication library (need MPI abstraction layer?)
-* Revive host-pinned buffers with GH shared memory
+# Our Goals
 
-## Our ideas
-* Too many MPI messages? Combine messages prior to send. Less trivial with sparse data.
-* Per-boundary kernel launches? Or use new par_for_outer
-* Autotuning in Kokkos
-* Ask Forrest how we can leverage Grace-Hopper features
-* Ask Forrest about a more formal way of switching between a default Kokkos backend and optional hardware (e.g. CUDA)-specific specializations for performance tuning.
+## Primary
 
-## Our proposed work
-* Create simple test problems (with/without sparse fields?) that illustrate this issue at scale
-* Try dense first, then generalize to sparse?
-* Be able to use the machines soon!
-* Implement our ideas
-* Measure performance improvement
+### Improve MPI scaling for Parthenon applications with many separately enrolled fields
+
+- Ideas
+  - Use smaller fixed-space communication buffers that greedily fill and send repeatedly until all data is exchanged
+  - Use contiguous buffers large enough to accommodate all fields (not respecting sparsity)
+  - Others?
+
+- Example problem: [`parthenon_vibe`, `advection`, `fine_advection`]
+  - Modify example to vary number of separately enrolled fields at runtime
+
+## Secondary
+
+### Improve kernel launching for large meshblocks on single nodes
+
+- Example problem:
+
+### Diagnose (and improve?) particle efficiency at scale
+
+- Example problem: `particles-example`
+
+### Multigrid performance
+
+- Example problem:
+
+### NCCL/RCCL evaluation
+
+- This would be a heavy lift to fully implement
+
+- Example problem: 
+
+### CUDA asynchronous memory copies
+
+- Example problem:
+
+# Team
+
+## Ben Ryan
+
+- Secondary goal interests
+  - Particle scaling
+
+## Luke 
+
+- Secondary goal interests
+
+## Philipp 
+
+- Secondary goal interests
+
+## Patrick 
+
+- Secondary goal interests
+
+## Alex 
+
+- Secondary goal interests
+
+## Nirmal
+
+- Secondary goal interests
+
+## Ben Prather
+
+- Secondary goal interests
+
+## Jonah
+
+- Secondary goal interests
+
 
