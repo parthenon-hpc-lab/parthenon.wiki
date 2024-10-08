@@ -60,7 +60,7 @@ Some notes for organizing our efforts
 ## Luke 
 
 - Secondary goal interests
-
+  - Multigrid parallel performance
 ## Philipp 
 
 - Secondary goal interests
