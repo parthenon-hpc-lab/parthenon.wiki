@@ -157,4 +157,49 @@ nb256.out:|-> 6.44e-01 sec 30.6% 100.0% 0.0% ------ 51 boundary_communication.cp
 
 - Secondary goal interests
 
+# Getting Started on Vista
+
+User guide: https://docs.tacc.utexas.edu/hpc/vista/
+
+To log in:
+
+	ssh [tacc username]@vista.tacc.utexas.edu
+	[enter your TACC password]
+	[enter your TACC 2FA pin]
+
+To get to your scratch space (purge policy should be ignorable by us for this hackathon):
+
+	cd $SCRATCH
+
+To get parthenon:
+
+	git clone https://github.com/parthenon-hpc-lab/parthenon.git
+	git submodule update --init --recursive
+
+To set up python for your user account:
+
+	module load phdf5
+	pip install numpy h5py
+
+To load the environment: 
+
+	module load nvidia/24.9
+	module load openmpi/5.0.5_nvc249
+	module load phdf5
+
+# Two-hour interactive job on a Grace-Hopper node:
+
+	idev -p gh -N 1 -n 1 -m 120
+
+# Configure the code 
+
+	export NVCC_WRAPPER_DEFAULT_COMPILER=mpicxx
+	cmake -DKokkos_ENABLE_CUDA=ON -DPARTHENON_DISABLE_HDF5_COMPRESSION=ON -DKokkos_ARCH_HOPPER90=On -DCMAKE_CXX_COMPILER=/path/to/source/parthenon/external/Kokkos/bin/nvcc_wrapper -DCMAKE_C_COMPILER=mpicc /path/to/source/parthenon
+
+# Run the code with UCX workarounds:
+
+	export UCX_CUDA_COPY_DMABUF=n
+	export UCX_TLS=^gdr_copy
+	ibrun /path/to/build/example/advection/advection-example -i /path/to/source/parthenon/example/advection/parthinput.advection
+
 
