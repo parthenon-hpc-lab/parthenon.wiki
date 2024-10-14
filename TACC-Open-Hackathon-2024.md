@@ -187,16 +187,16 @@ To load the environment:
 	module load openmpi/5.0.5_nvc249
 	module load phdf5
 
-# Two-hour interactive job on a Grace-Hopper node:
+Two-hour interactive job on a Grace-Hopper node:
 
 	idev -p gh -N 1 -n 1 -m 120
 
-# Configure the code 
+Configure the code 
 
 	export NVCC_WRAPPER_DEFAULT_COMPILER=mpicxx
 	cmake -DKokkos_ENABLE_CUDA=ON -DPARTHENON_DISABLE_HDF5_COMPRESSION=ON -DKokkos_ARCH_HOPPER90=On -DCMAKE_CXX_COMPILER=/path/to/source/parthenon/external/Kokkos/bin/nvcc_wrapper -DCMAKE_C_COMPILER=mpicc /path/to/source/parthenon
 
-# Run the code with UCX workarounds:
+Run the code with UCX workarounds:
 
 	export UCX_CUDA_COPY_DMABUF=n
 	export UCX_TLS=^gdr_copy
