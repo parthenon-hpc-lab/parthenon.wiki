@@ -28,9 +28,77 @@ Some notes for organizing our efforts
 
 ## Secondary
 
-### Improve kernel launching for large meshblocks on single nodes
+### Improve buffer kernel performance for few (large) blocks
 
-- Example problem:
+#### Sample input (using plain advection example)
+```
+<parthenon/job>
+problem_id = advection
+
+<parthenon/mesh>
+refinement = none
+
+nx1 = 256
+x1min = -0.5
+x1max = 0.5
+ix1_bc = periodic
+ox1_bc = periodic
+
+nx2 = 256
+x2min = -0.5
+x2max = 0.5
+ix2_bc = periodic
+ox2_bc = periodic
+
+nx3 = 256
+x3min = -0.5
+x3max = 0.5
+ix3_bc = periodic
+ox3_bc = periodic
+
+<parthenon/meshblock>
+nx1 = 128
+nx2 = 128
+nx3 = 128
+
+<parthenon/time>
+nlim = 25
+tlim = 1.0
+integrator = rk2
+ncycle_out_mesh = -10000
+
+<Advection>
+cfl = 0.45
+vx = 1.0
+vy = 1.0
+vz = 1.0
+profile = hard_sphere
+
+refine_tol = 0.3    # control the package specific refinement tagging function
+derefine_tol = 0.03
+compute_error = false
+num_vars = 1 # number of variables
+vec_size = 10 # size of each variable
+fill_derived = false # whether to fill one-copy test vars
+```
+
+#### Current performance
+
+Sample performance on a single GH200 (ran above with block sizes of 64, 128 and 256):
+
+```
+nb64.out:|-> 6.62e-02 sec 3.6% 100.0% 0.0% ------ 51 boundary_communication.cpp::96::SendBoundBufs [for]
+nb128.out:|-> 1.44e-01 sec 11.0% 100.0% 0.0% ------ 51 boundary_communication.cpp::96::SendBoundBufs [for]
+nb256.out:|-> 5.45e-01 sec 25.9% 100.0% 0.0% ------ 51 boundary_communication.cpp::96::SendBoundBufs [for]
+```
+
+```
+nb64.out:|-> 8.81e-02 sec 4.8% 100.0% 0.0% ------ 51 boundary_communication.cpp::274::SetBounds [for]
+nb128.out:|-> 1.69e-01 sec 12.9% 100.0% 0.0% ------ 51 boundary_communication.cpp::274::SetBounds [for]
+nb256.out:|-> 6.44e-01 sec 30.6% 100.0% 0.0% ------ 51 boundary_communication.cpp::274::SetBounds [for]
+```
+
+
 
 ### Diagnose (and improve?) particle efficiency at scale
 
@@ -61,9 +129,11 @@ Some notes for organizing our efforts
 
 - Secondary goal interests
   - Multigrid parallel performance
+
 ## Philipp 
 
 - Secondary goal interests
+  - Improve buffer kernel performance for few (large) blocks
 
 ## Patrick 
 
