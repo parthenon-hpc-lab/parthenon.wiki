@@ -141,7 +141,8 @@ nb256.out:|-> 6.44e-01 sec 30.6% 100.0% 0.0% ------ 51 boundary_communication.cp
 
 ## Alex 
 
-- Secondary goal interests
+- Particles
+- NCCL
 
 ## Nirmal
 
