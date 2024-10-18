@@ -177,14 +177,14 @@ To get parthenon:
 	git clone https://github.com/parthenon-hpc-lab/parthenon.git
 	git submodule update --init --recursive
 
-Two-hour interactive job on a Grace-Hopper node:
-
-	idev -p gh -N 1 -n 1 -m 120
-
 To set up python for your user account:
 
 	module load phdf5
 	pip install numpy h5py
+
+Two-hour interactive job on a Grace-Hopper node:
+
+	idev -p gh -N 1 -n 1 -m 120
 
 To load the environment: 
 
