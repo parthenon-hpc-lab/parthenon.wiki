@@ -177,6 +177,10 @@ To get parthenon:
 	git clone https://github.com/parthenon-hpc-lab/parthenon.git
 	git submodule update --init --recursive
 
+Two-hour interactive job on a Grace-Hopper node:
+
+	idev -p gh -N 1 -n 1 -m 120
+
 To set up python for your user account:
 
 	module load phdf5
@@ -187,10 +191,6 @@ To load the environment:
 	module load nvidia/24.9
 	module load openmpi/5.0.5_nvc249
 	module load phdf5
-
-Two-hour interactive job on a Grace-Hopper node:
-
-	idev -p gh -N 1 -n 1 -m 120
 
 Configure the code 
 
