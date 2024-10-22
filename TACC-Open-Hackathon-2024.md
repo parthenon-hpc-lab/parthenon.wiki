@@ -61,9 +61,13 @@ ix3_bc = periodic
 ox3_bc = periodic
 
 <parthenon/meshblock>
-nx1 = 96
-nx2 = 96
-nx3 = 96
+#nx1 = 96
+#nx2 = 96
+#nx3 = 96
+# 27 meshblocks/GPU shows much worse scaling for the fragmented communication case
+nx1 = 32
+nx2 = 32
+nx3 = 32
 
 <parthenon/time>
 nlim = 100
