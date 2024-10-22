@@ -18,13 +18,81 @@ Some notes for organizing our efforts
 
 ### Improve MPI scaling for Parthenon applications with many separately enrolled fields
 
-- Ideas
-  - Use smaller fixed-space communication buffers that greedily fill and send repeatedly until all data is exchanged
-  - Use contiguous buffers large enough to accommodate all fields (not respecting sparsity)
-  - Others?
+Baseline input for `fine_advection` in https://github.com/parthenon-hpc-lab/parthenon/pull/1103:
 
-- Example problem: [`parthenon_vibe`, `advection`, `fine_advection`]
-  - Modify example to vary number of separately enrolled fields at runtime
+```
+# ========================================================================================
+#  (C) (or copyright) 2020-2024. Triad National Security, LLC. All rights reserved.
+#
+#  This program was produced under U.S. Government contract 89233218CNA000001 for Los
+#  Alamos National Laboratory (LANL), which is operated by Triad National Security, LLC
+#  for the U.S. Department of Energy/National Nuclear Security Administration. All rights
+#  in the program are reserved by Triad National Security, LLC, and the U.S. Department
+#  of Energy/National Nuclear Security Administration. The Government is granted for
+#  itself and others acting on its behalf a nonexclusive, paid-up, irrevocable worldwide
+#  license in this material to reproduce, prepare derivative works, distribute copies to
+#  the public, perform publicly and display publicly, and to permit others to do so.
+# ========================================================================================
+
+<parthenon/job>
+problem_id = advection
+
+<parthenon/mesh>
+refinement = none
+#refinement = adaptive
+#numlevel = 3
+
+nx1 = 96
+x1min = -0.5
+x1max = 0.5
+ix1_bc = periodic
+ox1_bc = periodic
+
+nx2 = 96
+x2min = -0.5
+x2max = 0.5
+ix2_bc = periodic
+ox2_bc = periodic
+
+nx3 = 96
+x3min = -0.5
+x3max = 0.5
+ix3_bc = periodic
+ox3_bc = periodic
+
+<parthenon/meshblock>
+nx1 = 96
+nx2 = 96
+nx3 = 96
+
+<parthenon/time>
+nlim = 100
+tlim = 100.0
+integrator = rk2
+ncycle_out_mesh = -10000
+
+<Advection>
+cfl = 0.45
+vx = 1.0
+vy = 1.0
+vz = 1.0
+profile = hard_sphere
+
+# "Fragmented" mode
+shape_size = 1
+sparse_size = 10
+# "Coalesced" mode
+#shape_size = 10
+#sparse_size = 1
+do_regular_advection = true
+do_fine_advection = false
+do_CT_advection = false
+alloc_threshold = 0.0
+dealloc_threshold = 0.0
+
+refine_tol = 0.3    # control the package specific refinement tagging function
+derefine_tol = 0.03
+```
 
 ## Secondary
 
