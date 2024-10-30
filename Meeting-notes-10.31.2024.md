@@ -1,0 +1,3 @@
+- [ ] Individual/group updates
+- [ ] Follow up on hackathon
+- [ ] Review non-WIP PRs
