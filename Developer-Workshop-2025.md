@@ -1,0 +1,57 @@
+### Time and place
+
+- 16-20 Jun in Ann Arbor, MI
+
+### Links
+- potentially to a shared live document?
+- potentially to downstream code presentations?
+
+### Potential topics
+
+In no particular order with no particular priority.
+
+Extracted from past meeting notes, discussion, last dev meeting agenda, issues, etc.
+
+Please add/edit as needed (also during the week).
+
+- State of the union
+- Next "big" features/improvements
+  - 
+  - standardized format for input files
+  - Un`Real` fields
+  - `Mesh` variables
+  - buffer communications (performance, packing, ...)
+  - performance regression tests and monitoring
+  - get rid or warnings
+  - single precision
+- Open issues and PRs
+  - ...
+- Documentation
+- Administrative
+  - future meeting time
+  - Github cleanup (issues, PRs, branches)
+  - Logo
+  - Update of outreach/impact [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Meetings,-Publications,-and-Presentations)
+
+
+### List of participants
+
+Please add yourself to the list.
+
+1. Josh Dolence (LANL)
+1. Forrest Glines (Nvidia)
+1. Philipp Grete (Hamburg Observatory)
+1. Jonah Miller (LANL)
+1. Patrick Mullen (LANL)
+1. Brian O'Shea (MSU)
+1. Ben Prather (LANL)
+1. Luke Roberts (LANL)
+1. Jim Stone (IAS)
+1. Carolyn Wendeln (MSU)
+1. ...
+
+### Agenda
+
+...
+
+ 
