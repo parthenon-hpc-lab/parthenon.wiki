@@ -2,15 +2,19 @@
 `Parthenon` documentation is hosted [here](https://parthenon-hpc-lab.github.io/parthenon/develop/index.html).
 
 ## Publications and Presentations
-An incomplete listing of `Parthenon`-related publications/presentations can be found [here](https://github.com/lanl/parthenon/wiki/Meetings,-Publications,-and-Presentations).
+An incomplete listing of `Parthenon`-related publications/presentations can be found [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Meetings,-Publications,-and-Presentations).
+
+## Developer Workshop 2025
+Overview [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Developer-Workshop-2025)
 
 ## TACC Open Hackathon 2024
 [Planning notes](https://github.com/parthenon-hpc-lab/parthenon/wiki/TACC-Open-Hackathon-2024)
 
 ## Developer Workshop 2022
-Overview [here](https://github.com/lanl/parthenon/wiki/Developer-Workshop-2022).
+Overview [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Developer-Workshop-2022).
 
 ## Meeting Notes
+* [06.05.2025](https://github.com/parthenon-hpc-lab/parthenon/wiki/2025.06.05-Meeting-Notes)
 * [05.15.2025](https://github.com/parthenon-hpc-lab/parthenon/wiki/2025.05.15-Meeting-Notes)
 * [04.03.2025](https://github.com/parthenon-hpc-lab/parthenon/wiki/2025.04.03-Meeting-Notes)
 * [03.13.2025](https://github.com/parthenon-hpc-lab/parthenon/wiki/2025.03.13-Meeting-Notes)
