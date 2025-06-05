@@ -22,10 +22,15 @@ Please add/edit as needed (also during the week).
     - need to update/document examples
     - move some examples to regression tests
     - highlight features of each examples
-  - 
+  - Enroll/reporting various timestep constraints (per package) -> vector
+  - Add capability to redo a timestep (might need to move calculation of dt out of `Step()`)
+  - Consistency of calculating `dt` for AMR sims (no update after load balancing)
+  - Mesh refinement strategies (other than 2x2x2) <-> Frankenblocks
+  - CMake presets instead of machine files (or use shell scripts) or keep as is
   - Report/estimate memory usage requirements
   - Particles load balancing/AMR
   - Autotuning of kernels [#1200](https://github.com/parthenon-hpc-lab/parthenon/issues/1200)
+    - evaluate different abstraction to handle (hierarchical) parallelism that works for small and large number of blocks
   - Code manifest [#1227](https://github.com/parthenon-hpc-lab/parthenon/issues/1227)
   - Derived/virtual field registry [#1228](https://github.com/parthenon-hpc-lab/parthenon/issues/1228)
   - standardized format for input files
@@ -42,6 +47,10 @@ Please add/edit as needed (also during the week).
   - Unified `par_dispatch` [#1142](https://github.com/parthenon-hpc-lab/parthenon/pull/1142)
   - ...
 - Documentation
+  - Overall reorg/cleanup
+  - Tutorial/intro
+  - Best pratices/performance hints
+  - FAQ
 - Administrative
   - future meeting time
   - Github cleanup (issues, PRs, branches)
