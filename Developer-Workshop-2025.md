@@ -1,10 +1,32 @@
 ### Time and place
 
 - 16-20 Jun in Ann Arbor, MI
+- Start at 9am
+- 4th floor conference room of 3220 Green Ct.
 
 ### Links
 - potentially to a shared live document?
 - potentially to downstream code presentations?
+
+## Tentative schedule
+- Monday morning talks, 15 mins each
+  - Brandon Barker: Phoebus
+  - Oleksii Beznosov: Parthenon-PIC
+  - Adam Dempsey: Assail and Artemis
+  - Josh Dolence: Riot
+  - Philipp Grete: AthenaPK
+  - Ben Prather: KHARMA
+  - Adam Reyes: Flash + Parthenon
+  - Ryan Wollaeger: Jaybenne
+- Monday afternoon, planning session for the rest of the week
+- Tuesday morning talks, 30 mins each
+  - Alex Gorodetsky: Tensors
+  - Jonah Miller: singularity suite of codes
+  - Venkat Raman: TBD
+  - Luke Roberts: New Parthenon features
+  - Jim Stone: Block AMR future directions
+- Tuesday afternoon, hacking
+- Remaining time: hacking
 
 ### Potential topics
 
