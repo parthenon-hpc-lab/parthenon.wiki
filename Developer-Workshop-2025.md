@@ -41,9 +41,10 @@ Please add/edit as needed (also during the week).
   - `Params` <-> `pinput` <-> plus info from where parameters came from
   - Upstream support for non-cart coordinates (and caching coord data)
   - Cleanup example directory
-    - need to update/document examples
+    - need to update/document examples, benchmarks
     - move some examples to regression tests
     - highlight features of each examples
+  - Update parthenon-hydro
   - Enroll/reporting various timestep constraints (per package) -> vector
   - Add capability to redo a timestep (might need to move calculation of dt out of `Step()`)
   - Consistency of calculating `dt` for AMR sims (no update after load balancing)
@@ -62,7 +63,11 @@ Please add/edit as needed (also during the week).
   - performance regression tests
   - integrated performance monitoring [#1180](https://github.com/parthenon-hpc-lab/parthenon/issues/1180)
   - get rid or warnings
-  - single precision
+  - single/mixed precision
+  - Tensors/linear algebra
+  - load balancing/timers
+  - upstream support for multi-patch
+  - remove legacy packs/maybe wrap sparse packs
   - ...
 - Open issues and PRs
   - Coalesced buffer comm [#1192](https://github.com/parthenon-hpc-lab/parthenon/pull/1192)
@@ -96,34 +101,7 @@ Please add yourself to the list.
 1. Carolyn Wendeln (MSU)
 1. ...
 
-### Agenda
 
-Tentative (and probably not up to date at the moment).
-
-- Day 1: Downstream codes
-  - Current codes (downstream codes and application areas much more diverse)
-    - Riot
-    - Asail
-    - Artemis
-    - Jaybenne
-    - Phoebus
-    - SingularityEOS
-    - Flash
-    - AthenaPK
-    - AthenaK
-- Day 2: State of the union and Horizon talks
-  - Dedicated session for the new cool stuff in Parthenon since the last workshop
-    - Non cc-fields
-    - Multigrid
-    - Forrest OctTree
-    - Curvilinear Coords
-    - Coalesced comms
-    - Outputs: OpenPMD/Ascent
-  - Session on future topics/developments
-    - Tensor networks
-    - Reduced order methods
-    - ...
-- Day 3/4/5 Hackathon
 
 
 
