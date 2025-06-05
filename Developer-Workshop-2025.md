@@ -16,15 +16,30 @@ Please add/edit as needed (also during the week).
 
 - State of the union
 - Next "big" features/improvements
+  - `Params` <-> `pinput` <-> plus info from where parameters came from
+  - Upstream support for non-cart coordinates (and caching coord data)
+  - Cleanup example directory
+    - need to update/document examples
+    - move some examples to regression tests
+    - highlight features of each examples
   - 
+  - Report/estimate memory usage requirements
+  - Particles load balancing/AMR
+  - Autotuning of kernels [#1200](https://github.com/parthenon-hpc-lab/parthenon/issues/1200)
+  - Code manifest [#1227](https://github.com/parthenon-hpc-lab/parthenon/issues/1227)
+  - Derived/virtual field registry [#1228](https://github.com/parthenon-hpc-lab/parthenon/issues/1228)
   - standardized format for input files
   - Un`Real` fields
   - `Mesh` variables
   - buffer communications (performance, packing, ...)
-  - performance regression tests and monitoring
+  - performance regression tests
+  - integrated performance monitoring [#1180](https://github.com/parthenon-hpc-lab/parthenon/issues/1180)
   - get rid or warnings
   - single precision
+  - ...
 - Open issues and PRs
+  - Coalesced buffer comm [#1192](https://github.com/parthenon-hpc-lab/parthenon/pull/1192)
+  - Unified `par_dispatch` [#1142](https://github.com/parthenon-hpc-lab/parthenon/pull/1142)
   - ...
 - Documentation
 - Administrative
@@ -52,6 +67,33 @@ Please add yourself to the list.
 
 ### Agenda
 
-...
+Tentative (and probably not up to date at the moment).
+
+- Day 1: Downstream codes
+  - Current codes (downstream codes and application areas much more diverse)
+    - Riot
+    - Asail
+    - Artemis
+    - Jaybenne
+    - Phoebus
+    - SingularityEOS
+    - Flash
+    - AthenaPK
+    - AthenaK
+- Day 2: State of the union and Horizon talks
+  - Dedicated session for the new cool stuff in Parthenon since the last workshop
+    - Non cc-fields
+    - Multigrid
+    - Forrest OctTree
+    - Curvilinear Coords
+    - Coalesced comms
+    - Outputs: OpenPMD/Ascent
+  - Session on future topics/developments
+    - Tensor networks
+    - Reduced order methods
+    - ...
+- Day 3/4/5 Hackathon
+
+
 
  
