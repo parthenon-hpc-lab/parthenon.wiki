@@ -54,6 +54,7 @@ Please add/edit as needed (also during the week).
   - Particles load balancing/AMR
   - Autotuning of kernels [#1200](https://github.com/parthenon-hpc-lab/parthenon/issues/1200)
     - evaluate different abstraction to handle (hierarchical) parallelism that works for small and large number of blocks
+  - New par dispatch machinery
   - Code manifest [#1227](https://github.com/parthenon-hpc-lab/parthenon/issues/1227)
   - Derived/virtual field registry [#1228](https://github.com/parthenon-hpc-lab/parthenon/issues/1228)
   - standardized format for input files
