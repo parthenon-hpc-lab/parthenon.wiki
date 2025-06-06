@@ -71,6 +71,7 @@ Please add/edit as needed (also during the week).
   - remove legacy packs/maybe wrap sparse packs
   - Threading for tasks
   - in situ vis
+  - adaptive timestepping
   - ...
 - Open issues and PRs
   - Coalesced buffer comm [#1192](https://github.com/parthenon-hpc-lab/parthenon/pull/1192)
