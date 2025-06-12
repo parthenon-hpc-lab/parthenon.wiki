@@ -2,7 +2,7 @@
 
 - 16-20 Jun in Ann Arbor, MI
 - Start at 9am
-- 4th floor conference room of 3220 Green Ct.
+- 4th floor conference room of 3520 Green Ct.
 
 ### Links
 - potentially to a shared live document?
