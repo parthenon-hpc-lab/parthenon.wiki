@@ -180,7 +180,7 @@ Please add yourself to the list.
 - Remove legacy packs (Luke, Jonah, Downstreams)
   - PackDescriptor caching MR (Luke)
 - Mesh-level data (Philipp)
-- Markdown in sphincs (Jonah)
+- Markdown in sphincs docs (Jonah, Ben)
 
 ## Things to discuss, that we MIGHT actually work on it
 - Inputs
