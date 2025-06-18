@@ -189,6 +189,7 @@ Please add yourself to the list.
   - Compilable input files (Adam D.)
 - Spherical-polar meshblock connectivity/transmitting boundaries (Adam D., Josh, Luke, Ben)
 - Coordinates caching (Jonah, Adam D., Luke, Josh)
+- Mesh initialization (Jonah, Adam D., Luke, Josh)
 
 ## Things to discuss but not do
 - HPSF
