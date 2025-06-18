@@ -103,6 +103,7 @@ Please add yourself to the list.
 1. Luke Roberts (LANL)
 1. Jim Stone (IAS)
 1. Carolyn Wendeln (MSU)
+1. Samuel Jones (LANL)
 1. ...
 
 # Ideas for rest of week
@@ -140,7 +141,7 @@ Please add yourself to the list.
 - Timestep related stuff
   - Two dts -> 1 dt
   - Different packages report dt automatically
-    - Report which package is controlling the timestep (Help wanted)
+    - Report which package is controlling the timestep (Sam)
     - Report cell that controls the timestep
   - Trial and restart timestep
 - Boundary conditions
