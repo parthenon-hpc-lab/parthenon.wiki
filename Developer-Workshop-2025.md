@@ -119,7 +119,6 @@ Please add yourself to the list.
 - Clean up examples and regression tests
 - Improve documentation, and/or make a tutorial
 - Pack interfaces
-- Problem generators refactor
 - Upstreaming features:
   - Update utilities for CT
   - High-order utilities
@@ -183,6 +182,7 @@ Please add yourself to the list.
   - PackDescriptor caching MR (Luke)
 - Mesh-level data (Philipp)
 - Markdown in sphincs docs (Jonah, Ben)
+- Problem generators refactor (Jonah)
 
 ## Things to discuss, that we MIGHT actually work on it
 - Inputs
