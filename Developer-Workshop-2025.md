@@ -170,6 +170,7 @@ Please add yourself to the list.
 - Remeshing on load (Jonah, Ben P.)
   - Two meshes
   - Load and interpolate arbitrary data
+- Automatically capture/document Parameter Input (Jonah, Adam R.)
 
 ## Things we're aspiring to do
 - Coalesced comms
