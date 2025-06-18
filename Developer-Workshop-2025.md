@@ -47,7 +47,7 @@ Please add/edit as needed (also during the week).
   - Update parthenon-hydro
   - Enroll/reporting various timestep constraints (per package) -> vector
   - Add capability to redo a timestep (might need to move calculation of dt out of `Step()`)
-  - Consistency of calculating `dt` for AMR sims (no update after load balancing)
+  - Consistency of calculating `dt` for AMR sims
   - Mesh refinement strategies (other than 2x2x2) <-> Frankenblocks
   - CMake presets instead of machine files (or use shell scripts) or keep as is
   - Report/estimate memory usage requirements
@@ -109,13 +109,9 @@ Please add yourself to the list.
 
 ## The big list
 
-- Load balancing
-  - Cost function
-  - Swarm load balancing
 - small meshblock performance
 - big meshblock performance/hierarchical parallelism
-- Params/Pinput/TOML/Auto-capturing inputs for documentation
-- Swarm AMR
+- Params/Pinput/Auto-capturing inputs for documentation
 - Number of packs per rank
 - Synchronize coordinates implementations
 - Expose type-based variable macros
@@ -128,8 +124,6 @@ Please add yourself to the list.
   - High-order utilities
   - Additional indexing utilities
   - Clean up type-based variable naming to better intermix sparse and tensor indices
-  - Remeshing on load
-    - Two mesh objects
   - RKL2/IMEX
 - CI:
   - more automated checks
@@ -140,20 +134,16 @@ Please add yourself to the list.
 - Warning free compilation
 - Are we happy with our current IO and vis toolchain?
   - how much more could/should parthenon own in vis world
-  - Adam's compilable inputs
   - Ray tracing
   - slices
-  - OpenPMD/Adios2
 - Code-sharing database
 - Timestep related stuff
-  - Fix setting the timestep
   - Two dts -> 1 dt
   - Different packages report dt automatically
-    - Report which package is controlling the timestep
+    - Report which package is controlling the timestep (Help wanted)
     - Report cell that controls the timestep
   - Trial and restart timestep
 - Boundary conditions
-  - Spherical-polar meshblock connectivity/transmitting boundaries
   - shearing boxes
   - forest boundaries
 - Combine reductions across reduction calls
@@ -164,22 +154,38 @@ Please add yourself to the list.
 - Single/mixed precision
 - Frankenblocks
 - Autotuning of kernels
-- LOGO
 - Additional data types for fields?
   - refactor which things are templated on underlying variable type
 - Downstream help 
 
 ## Things we're going to actually do 
-- Unified par dispatch
-- Remove legacy packs
+- Unified par dispatch (Forrest + Adam R.)
 - Embedded performance monitoring/timeouts
-- OpenPMD/Adios2
+- OpenPMD/Adios2 (Philipp, Patrick)
+- Update Partheon Hydro (Carolyn)
+- Swarm AMR (Oleksii)
+- Time-dependent boundary conditions in a backwards compatible way (Brandon, Adam R., Ben P.)
+- Type-based scratch (Luke, Adam R., Ben P.)
+- Remeshing on load (Jonah, Ben P.)
+  - Two meshes
+  - Load and interpolate arbitrary data
 
 ## Things we're aspiring to do
 - Coalesced comms
-- Load balancing
-- Swarm AMR
+- Load balancing (Josh, Forrest)
+  - Heuristics (Jonah?)
+    - PCA
+    - AI for load balancing
 - 1 Tensor timestep on one block
+- Remove legacy packs (Luke, Jonah, Downstreams)
+  - PackDescriptor caching MR (Luke)
+- Mesh-level data (Philipp)
+
+## Things to discuss, that we MIGHT actually work on it
+- Inputs
+  - TOML (Brandon?)
+  - Compilable input files (Adam D.)
+- Spherical-polar meshblock connectivity/transmitting boundaries (Adam D., Josh, Luke, Ben)
 
 ## Things to discuss but not do
 - HPSF
