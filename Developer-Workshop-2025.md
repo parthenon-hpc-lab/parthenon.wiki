@@ -1,7 +1,6 @@
-## Time and place
+## Time and Place
 
 - 16-20 Jun in Ann Arbor, MI
-- Start at 9am
 - 4th floor conference room of 3520 Green Ct.
 
 ## Presentation Notes
