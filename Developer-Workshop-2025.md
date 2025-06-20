@@ -75,66 +75,7 @@
     - Need multiple fields inside AMR routines
     - Need mesh generators
 
-## Idea Board
-
-- small meshblock performance
-- big meshblock performance/hierarchical parallelism
-- Params/Pinput/Auto-capturing inputs for documentation
-- Number of packs per rank
-- Synchronize coordinates implementations
-- Expose type-based variable macros
-- Clean up examples and regression tests
-- Improve documentation, and/or make a tutorial
-- Pack interfaces
-- Upstreaming features:
-  - Update utilities for CT
-  - High-order utilities
-    - Maybe some discussion to be had about curating downstream reconstructions
-    - settling on an interface
-      - Adam to walk us through how subpacks work at next parthenon sync
-      - Ben to walk us through method in KHARMA at an upcoming sync
-    - where does this all go in repository?
-      - Separate concerns a bit more: 
-        - think about a name for what this might be
-        - shared packages?
-        - should also refactor/re-organize interface folder
-  - Additional indexing utilities
-  - Clean up type-based variable naming to better intermix sparse and tensor indices
-  - RKL2/IMEX
-- CI:
-  - more automated checks
-  - downstream code tests
-  - performance benchmarking
-  - ParameterInput auto doc building
-  - clang tidy
-- Warning free compilation
-- Are we happy with our current IO and vis toolchain?
-  - how much more could/should parthenon own in vis world
-  - Ray tracing
-  - slices
-- Code-sharing database
-- Timestep related stuff
-  - Two dts -> 1 dt
-  - Different packages report dt automatically
-    - Report which package is controlling the timestep (Sam)
-    - Report cell that controls the timestep
-  - Trial and restart timestep
-- Boundary conditions
-  - shearing boxes
-  - forest boundaries
-- Combine reductions across reduction calls
-- More realistic benchmarking
-  - More benchmarks in CI like our real codes
-  - Parthenon-VIBE needs to be updated
-- User-defined domain decomposition
-- Single/mixed precision
-- Frankenblocks
-- Autotuning of kernels
-- Additional data types for fields?
-  - refactor which things are templated on underlying variable type
-- Downstream help 
-
-## Things we're going to actually do 
+## Things worked on
 - Unified par dispatch (Forrest + Adam R.)
 - Embedded performance monitoring/timeouts
 - OpenPMD/Adios2 (Philipp, Patrick)
@@ -164,15 +105,13 @@
   - Philipp to test
   - Update at next sync
 
-## Things to discuss, that we MIGHT actually work on it
+## Things discussed
 - Inputs
   - TOML (Brandon?)
   - Compilable input files (Adam D.)
 - Spherical-polar meshblock connectivity/transmitting boundaries (Adam D., Josh, Luke, Ben)
 - Coordinates caching (Jonah, Adam D., Luke, Josh)
 - Mesh initialization (Jonah, Adam D., Luke, Josh)
-
-## Things to discuss but not do
 - HPSF
   - Broadly we're all interested
   - Someone needs to help organize the administrative pieces (Philipp)
@@ -214,7 +153,7 @@
     - May be an opportunity to remove concepts lite when they work
   - Kokkos will soon demand C++20. Summer 2025. Pretty imminent.
 
-## Things we're just tabling
+## Things tabled
 - Julia bindings?
 - Local timestepping
 
@@ -281,3 +220,5 @@ Please add/edit as needed (also during the week).
   - Github cleanup (issues, PRs, branches)
   - Logo
   - Update of outreach/impact [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Meetings,-Publications,-and-Presentations)
+
+
