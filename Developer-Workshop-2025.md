@@ -196,8 +196,12 @@ Please add yourself to the list.
 - HPSF
 - Tensors
 - Sophisticated Coordinates. Supports:
-  - Cubed sphere (Josh, Adam D., Jonah, Luke)
-  - Mesh reader
+  - 2D Cubed sphere (Josh, Adam D., Jonah, Luke)
+  - 2D box mesh
+  - simple Mesh reader
+- 3D forest neighbor finding. Supports:
+  - 3D box mesh
+  - more exciting 3d meshes
 
 ## Things we're just tabling
 - Julia bindings?
