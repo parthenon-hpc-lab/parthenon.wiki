@@ -195,7 +195,9 @@ Please add yourself to the list.
 ## Things to discuss but not do
 - HPSF
 - Tensors
-- Cubed sphere (Josh, Adam D., Jonah, Luke)
+- Sophisticated Coordinates. Supports:
+  - Cubed sphere (Josh, Adam D., Jonah, Luke)
+  - Mesh reader
 
 ## Things we're just tabling
 - Julia bindings?
