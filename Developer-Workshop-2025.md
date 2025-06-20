@@ -74,6 +74,28 @@
     - Need multiple fields inside AMR routines
     - Need mesh generators
 
+### Day 2
+
+- Parthenon in 2025
+    - Non-cell-centered fields
+    - Sparse/swarm packs
+    - Forest of octrees
+    - Ownership model is complicated
+    - We do not share edge fluxes across same-level boundaries
+    - Added new prolongation/restriction ops for new non-CC fields
+    - Metadata::CellMemAligned is set by default for fluxes
+    - Flux divergence updates do not exist (in parts) for non-CC fields
+    - Boundary conditions need work with non-CC fields, particularly with linear solvers
+    - Need to put the macro type-based stuff in parthenon, accessible to downstream codes
+    - MG boundary conditions are WIP... e.g., multipole BCs for e.g., self-gravity may not be immediately straightforward
+    - Filling memory space that doesn’t exist for 3-valent node positions seems a bit not well-posed… what is the right decision?
+    - In 3D, allowing 3-valent, 4-valent, and 5-valent edges leads to a zoo of craziness
+    - OpenPMD is the standard; ADIOS2 is the framework (supporting different file types)
+        - Permits derived variables (e.g., not actually store, but computed from e.g., a “cons” vector)
+        - No XDMF required anymore with OpenPMD/ADIOS2
+        - GPU-aware IO (no channeling through Host)
+    - Histograms in Ascent were so slow that they were manually added to Parthenon
+
 ## Idea Board
 
 - small meshblock performance
