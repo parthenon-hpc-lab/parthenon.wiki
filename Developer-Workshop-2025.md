@@ -7,7 +7,6 @@
 
 ### Day 1
 - AthenaPK
-    - FOFC implementation... upstream?
     - RKL2 algorithm in parthenon? 
     - Flux-based pushing of tracers — use Riemann fluxes to push.
     - Legacy packs with single vector for `cons` and `prim`.
