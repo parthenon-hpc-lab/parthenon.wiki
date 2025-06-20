@@ -250,3 +250,6 @@ Please add yourself to the list.
 ## Things we're just tabling
 - Julia bindings?
 - Local timestepping
+
+## New time for parthenon syncs
+- Every other Thursday, 3pm ET
