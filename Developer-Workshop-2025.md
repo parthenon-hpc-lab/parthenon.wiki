@@ -122,6 +122,15 @@ Please add yourself to the list.
 - Upstreaming features:
   - Update utilities for CT
   - High-order utilities
+    - Maybe some discussion to be had about curating downstream reconstructions
+    - settling on an interface
+      - Adam to walk us through how subpacks work at next parthenon sync
+      - Ben to walk us through method in KHARMA at an upcoming sync
+    - where does this all go in repository?
+      - Separate concerns a bit more: 
+        - think about a name for what this might be
+        - shared packages?
+        - should also refactor/re-organize interface folder
   - Additional indexing utilities
   - Clean up type-based variable naming to better intermix sparse and tensor indices
   - RKL2/IMEX
@@ -172,17 +181,21 @@ Please add yourself to the list.
 - Automatically capture/document Parameter Input (Jonah, Adam R.)
 
 ## Things we're aspiring to do
-- Coalesced comms
-- Load balancing (Josh, Forrest)
-  - Heuristics (Jonah?)
-    - PCA
-    - AI for load balancing
-- 1 Tensor timestep on one block
+- Not much progress
+  - Coalesced comms
+  - Load balancing (Josh, Forrest)
+    - Heuristics (Jonah?)
+      - PCA
+      - AI for load balancing
+  - 1 Tensor timestep on one block
+  - Mesh-level data (Philipp)
+  - Markdown in sphincs docs (Jonah, Ben)
+  - Problem generators refactor (Jonah)
 - Remove legacy packs (Luke, Jonah, Downstreams)
-  - PackDescriptor caching MR (Luke)
-- Mesh-level data (Philipp)
-- Markdown in sphincs docs (Jonah, Ben)
-- Problem generators refactor (Jonah)
+  - PackDescriptor caching MR (Adam)
+  - Phoebus removing them
+  - Philipp to test
+  - Update at next sync
 
 ## Things to discuss, that we MIGHT actually work on it
 - Inputs
@@ -194,7 +207,32 @@ Please add yourself to the list.
 
 ## Things to discuss but not do
 - HPSF
+  - Broadly we're all interested
+  - Someone needs to help organize the administrative pieces (Philipp)
+    - github PR template with questionnaire. Philipp to investigate and then report back at next sync
+      - Code of conduct
+      - Governance plan
+      - Multiple levels to enter
+        - big leagues
+        - small, single person/institution
+        - in between
+  - Someone at LANL needs to figure out the legal questions from our side. Josh to email Feynmann center. 
 - Tensors
+  - SPARC team on the hook
+  - Interest from broader Parthenon community
+  - Lots of uncertainty
+    - Unlikely to be intrusive to the rest of the code
+  - Not sure what tooling necessary/available yet
+    - Boba (form LLNL)
+    - Memory pools/Umpire?
+    - Tensorflow?
+  - How general do we want to be?
+    - Boltzmann only?
+    - Quantum many body?
+    - Core that pulls all of space
+    - Architectures?
+      - Only trains?
+      - Hierarchical tucker?
 - Sophisticated Coordinates. Supports:
   - 2D Cubed sphere (Josh, Adam D., Jonah, Luke)
   - 2D box mesh
@@ -202,6 +240,12 @@ Please add yourself to the list.
 - 3D forest neighbor finding. Supports:
   - 3D box mesh
   - more exciting 3d meshes
+- We gotta get away from templating on Real
+- C++20
+  - Concepts don't seem to work with nvidia compilers?
+    - Adam D says nvcc does support in limited way?
+    - May be an opportunity to remove concepts lite when they work
+  - Kokkos will soon demand C++20. Summer 2025. Pretty imminent.
 
 ## Things we're just tabling
 - Julia bindings?
