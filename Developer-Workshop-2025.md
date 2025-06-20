@@ -75,28 +75,6 @@
     - Need multiple fields inside AMR routines
     - Need mesh generators
 
-
-
-## Tentative schedule
-- Monday morning talks, 15 mins each
-  - Brandon Barker: Phoebus
-  - Oleksii Beznosov: Parthenon-PIC
-  - Adam Dempsey: Assail and Artemis
-  - Josh Dolence: Riot
-  - Philipp Grete: AthenaPK
-  - Ben Prather: KHARMA
-  - Adam Reyes: Flash + Parthenon
-  - Ryan Wollaeger: Jaybenne
-- Monday afternoon, planning session for the rest of the week
-- Tuesday morning talks, 30 mins each
-  - Alex Gorodetsky: Tensors
-  - Jonah Miller: singularity suite of codes
-  - Venkat Raman: TBD
-  - Luke Roberts: New Parthenon features
-  - Jim Stone: Block AMR future directions
-- Tuesday afternoon, hacking
-- Remaining time: hacking
-
 ### Potential topics
 
 In no particular order with no particular priority.
