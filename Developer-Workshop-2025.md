@@ -96,6 +96,15 @@
         - GPU-aware IO (no channeling through Host)
     - Histograms in Ascent were so slow that they were manually added to Parthenon
 
+- Singularity Ecosystem
+    - How do we prevent having like four different copies of kokkos, ports-of-call, etc. among different submodules
+    - Multigroup opacities (i.e., accesses passing a group index) are not available yet
+    - Interest in more complicated mixture models
+    - Interest in rate equations… does it belong in singularity ecosystem?
+    - Submodule vs fetch: Miller favors submodule; Grete asks if Jonah’s concerns over cmake fetch are alleviated by shipping our own tar files
+    - Logs are slow… transcendental functions are a performant path forward (3x on intel?)
+    - On ARM systems, transcendental functions for logs are not performant (because there is dedicated hardware for log)
+
 ## Idea Board
 
 - small meshblock performance
