@@ -1,12 +1,82 @@
-### Time and place
+## Time and place
 
 - 16-20 Jun in Ann Arbor, MI
 - Start at 9am
 - 4th floor conference room of 3520 Green Ct.
 
-### Links
-- potentially to a shared live document?
-- potentially to downstream code presentations?
+## Presentation Notes
+
+### Day 1
+- AthenaPK
+    - FOFC implementation... upstream?
+    - RKL2 algorithm in parthenon? 
+    - Flux-based pushing of tracers — use Riemann fluxes to push.
+    - Legacy packs with single vector for `cons` and `prim`.
+    - Inline C2P is seemingly faster? Need to carry both `cons` and `prim` pack?
+    - Will remove legacy packs this week?
+    - Compile time: ~10min on 16cores
+    - pack_size —> npartitions —> npacks_per_rank?
+    - Where should `if` vs `if constexpr` go? Breaking up kernels seems to pay dividends… 
+        - Craziness on Frontier (compilers failing or even silent failing)
+    - Reading/writing from 40TB outputs
+    - STS with 26 ghost zones to prevent comms in between sub-cycles
+    - Coalesced comms
+    - HDF5 seemingly “unsolvable” 
+    - Embedded performance monitoring (permit aborting if not getting expected performance)
+    - Balancing where you don’t lose allocation --> just make bad node go idle
+    - Watchdog monitors in parthenon?
+    - Parallel `yt` doesn’t seem to work at scale... Select sub-volume, go from there
+    - Ascent is no longer part of @pgrete’s workflow.  Working for Wibking
+    - Swarms and load balancing... diverging flows
+    - Monitor different timestep constraints
+
+- Artemis
+    - When adding something to a package, can we add some sort of Metadata info so that it can be absorbed into documentation
+    - gravity_pkg->template Param<Real>(“gx1”) can template go away?
+    - VI(n, DIR) <— can we remove?
+    - Should we adopt parth coordinates?
+
+- Jaybenne
+    - Ryan reports overall positive experience with Parthenon
+    - Reports our documentation is good (!?!?!)
+    - Showed first demonstration of coupling two Parthenon based codes (i.e., Artemis + Jaybenne)
+
+- Phoebus
+    - Code “theft” is quite straightforward given we all speak the same language
+
+- Riot
+    - Arbitrary variables, arbitrary blocks —> Efficient pack
+    - Coalesced comms can buy back lost MPI performance
+    - Fused loops i,j for CPU performance… but how about GPUs?
+    - Sparse physics <— only include subsets of blocks that are “active”
+    - How about implicit with sparse physics?
+    - Can ignore dt constraint for inactive blocks?
+    - Timer-based load balancing works ~perfectly on CPUs... but performance portability is challenging
+        - Need to get per-block timings, not an average
+    - Load balancing for implicit?
+    - Domain decomposition itself should be interrogated... sweeps
+
+- Multiscale Hybrid MHD-runaway
+    - Parthenon mesh is used to discretize momentum space, not physical space
+    - Particles are attached to blocks, but blocks are associated with momentum space, not physical space
+    - Needs particle AMR
+
+- Flash with Parthenon
+    - Path to parth: Open-ACC was a no-go
+    - Flash already employed paramesh… one-to-one mapping to parthenon
+    - Template dispatcher to avoid gross nested `if’s associated with functions templated on e.g., recon, riemann
+    - Generate documentation in CI / compile time by rps->Add<std::string>(“parthenon/mesh”, “refinement”)
+    - Problem with pin->GetOrAddReal()... many downstream codes extract the same input from multiple packages
+
+- Assail
+    - Use of Metadata::Fine
+    - Box mesh has weird connectivity
+    - Remapping between old and new meshes is a computational geometry nightmare
+    - Lots of thoughts about Adam’s input parsing
+    - Need multiple fields inside AMR routines
+    - Need mesh generators
+
+
 
 ## Tentative schedule
 - Monday morning talks, 15 mins each
