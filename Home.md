@@ -14,6 +14,7 @@ Overview [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Developer-Wo
 Overview [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Developer-Workshop-2022).
 
 ## Meeting Notes
+* [09.18.2025](https://github.com/parthenon-hpc-lab/parthenon/wiki/2025.09.18-Meeting-Notes)
 * [08.28.2025](https://github.com/parthenon-hpc-lab/parthenon/wiki/2025.08.28-Meeting-Notes)
 * [08.14.2025](https://github.com/parthenon-hpc-lab/parthenon/wiki/2025.08.14-Meeting-Notes)
 * [07.24.2025](https://github.com/parthenon-hpc-lab/parthenon/wiki/2025.07.24-Meeting-Notes)
