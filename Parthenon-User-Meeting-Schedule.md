@@ -1,6 +1,6 @@
 ## Monday:
-* 9-10 | Parthenon general background (Philipp Grete)
-* 10-11 | AthenaPK (Martin Fournier)
+* 9-10 Parthenon general background (Philipp Grete)
+* 10-11 AthenaPK (Martin Fournier)
 * 11-12 KHARMA (Cora Prather)
 * 12-2 Lunch
 * 2-4 Parthenon example walkthrough (Jonah Miller)
