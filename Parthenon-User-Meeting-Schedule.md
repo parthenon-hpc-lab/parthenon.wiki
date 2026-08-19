@@ -1,3 +1,5 @@
+All listed times are local to Boston/Eastern Standard Time.
+
 ## Monday:
 * 9-10 Parthenon general background (Philipp Grete)
 * 10-11 AthenaPK (Martin Fournier)
