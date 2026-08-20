@@ -21,7 +21,7 @@ All listed times are local to Boston/Eastern Standard Time.
 
 ## Wednesday:
 * 9-10 Intro to ICF (Josh Sauppe)
-* 10-10:30 
+* 10-10:30 Intro to Riot (Jonah Miller)
 * 10:30-11 Split into code groups, updates
 * 10:30-12:30 Hackathon
 * 12:30-2:30 Lunch
