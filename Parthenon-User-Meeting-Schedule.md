@@ -12,7 +12,7 @@ All listed times are local to Boston/Eastern Standard Time.
   * code-specific meetings/tutorials schedule
 
 ## Tuesday:
-* 9-10 Science talk
+* 9-10 Extended GRMHD with KHARMA (Vedant Dhruv)
 * 10-11 Performance notes (Philipp Grete)
 * 11-11:30 Split into code groups, updates
 * 11:30-12:30 Hackathon
@@ -28,7 +28,7 @@ All listed times are local to Boston/Eastern Standard Time.
 * 2:30-5:00 Hackathon
 
 ## Thursday:
-* 9-10 Extended GRMHD with KHARMA (Vedant Dhruv)
+* 9-10 Astrophysics with AthenaPK (Fernando Hidalgo Pineda)
 * 10-10:30 Split into code groups, updates
 * 10:30-12:30 Hackathon
 * 12:30-2:30 Lunch
