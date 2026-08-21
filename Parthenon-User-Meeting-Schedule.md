@@ -31,7 +31,8 @@ All listed times are local to Boston/Eastern Standard Time.
 * 9-10 Astrophysics with AthenaPK (Fernando Hidalgo Pineda)
 * 10-10:30 Split into code groups, updates
 * 10:30-12:30 Hackathon
-* 12:30-2:30 Lunch
+* 12:30-2 Lunch
+* 2-3 Parthenon Sync Meeting
 * 2:30-5:00 Hackathon
 
 ## Friday:
