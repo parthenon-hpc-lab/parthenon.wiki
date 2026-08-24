@@ -5,11 +5,11 @@ All listed times are local to Boston/Eastern Standard Time.
 * 10:00-11:00 AthenaPK (Martin Fournier)
 * 11:00-12:00 KHARMA (Cora Prather)
 * 12:00-2:00 Lunch
-* 2:00-4:00 Parthenon example walkthrough (Jonah Miller)
-* 4:00-5:00 Discussion:
+* 2:00-3:00 Discussion:
   * goals for the week
   * what info would be useful?
-  * code-specific meetings/tutorials schedule
+  * schedule any code-specific meetings/tutorials
+* 3:00-5:00 Parthenon example walkthrough (Jonah Miller)
 
 ## Tuesday:
 * 9:00-10:00 Extended GRMHD with KHARMA (Vedant Dhruv)
