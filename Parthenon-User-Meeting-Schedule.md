@@ -36,9 +36,8 @@ All listed times are local to Boston/Eastern Standard Time.
 * 3:00-5:00 Hackathon
 
 ## Friday:
-* 9:00-10:00 Science talk
-* 10:00-10:30 Split into code groups, updates
-* 10:30-12:30 Hackathon
+* 9:00-9:30 Split into code groups, updates
+* 9:30-12:30 Hackathon
 * 12:30-2:30 Lunch
 * 2:30-4:00 Hackathon
 * 4:00-5:00 Summary meeting:
