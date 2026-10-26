@@ -4,6 +4,9 @@
 ## Publications and Presentations
 An incomplete listing of `Parthenon`-related publications/presentations can be found [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Meetings,-Publications,-and-Presentations).
 
+## Developer Workshop 2026
+Overview [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Developer-Workshop-2026)
+
 ## User Meeting 2026
 Overview [here](https://github.com/parthenon-hpc-lab/parthenon/wiki/Parthenon-User-Meeting-Schedule)
 
